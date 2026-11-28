@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:29:44Z",
+  "generated_at": "2026-11-28T18:05:51Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -1235,31 +1235,6 @@
       "sector_trade_flag": true
     },
     {
-      "id": "119-HR-11127",
-      "number": "HR 11127",
-      "title": "To direct the Director of the National Institute of Standards and Technology to establish benchmarks for the timely remediation of software vulnerabilities by owners and operators of critical infrastructure, to establish a grant program for patch modernization and the reduction of the exposure of operational technology, and for other purposes.",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11127",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Whitesides, George [D-CA-27]",
-        "party": "D",
-        "state": "CA"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-S-4730",
       "number": "S 4730",
       "title": "Community College Agriculture Advancement Act of 2026",
@@ -1627,6 +1602,31 @@
         "name": "Rep. Baird, James R. [R-IN-4]",
         "party": "R",
         "state": "IN"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11118",
+      "number": "HR 11118",
+      "title": "Right-of-Way Infrastructure Development Act",
+      "sector": "PAVE",
+      "introduced_date": "2026-11-19",
+      "latest_action": {
+        "date": "2026-11-19",
+        "text": "Referred to the House Committee on Transportation and Infrastructure."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11118",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Scholten, Hillary J. [D-MI-3]",
+        "party": "D",
+        "state": "MI"
       },
       "committee_count": 1,
       "cosponsor_count": 0,
