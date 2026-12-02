@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:16:24Z",
+  "generated_at": "2026-12-02T07:42:34Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,20 +7,20 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 14,
+      "bill_count": 13,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 42
+      "avg_momentum": 41
     },
     "CIBR": {
       "name": "Cybersecurity",
       "short": "Cybersecurity",
       "etf": "CIBR",
       "color": "#3F7469",
-      "bill_count": 5,
+      "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 288,
-      "avg_momentum": 39
+      "avg_momentum": 38
     },
     "GRID": {
       "name": "Grid & Electrification",
@@ -30,7 +30,7 @@
       "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 265,
-      "avg_momentum": 37
+      "avg_momentum": 35
     },
     "QTUM": {
       "name": "Quantum Computing",
@@ -40,14 +40,14 @@
       "bill_count": 1,
       "trade_count": 5,
       "lobbying_count": 223,
-      "avg_momentum": 31
+      "avg_momentum": 23
     },
     "XBI": {
       "name": "Biotech",
       "short": "Biotech",
       "etf": "XBI",
       "color": "#2C6E8C",
-      "bill_count": 5,
+      "bill_count": 4,
       "trade_count": 1,
       "lobbying_count": 316,
       "avg_momentum": 41
@@ -57,10 +57,10 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 10,
+      "bill_count": 12,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 32
+      "avg_momentum": 34
     },
     "UFO": {
       "name": "Space",
@@ -80,7 +80,7 @@
       "bill_count": 7,
       "trade_count": 0,
       "lobbying_count": 235,
-      "avg_momentum": 38
+      "avg_momentum": 37
     },
     "SMH": {
       "name": "Semiconductors & AI",
@@ -107,10 +107,10 @@
       "short": "Agriculture",
       "etf": "MOO",
       "color": "#8A7A3C",
-      "bill_count": 6,
+      "bill_count": 5,
       "trade_count": 0,
       "lobbying_count": 209,
-      "avg_momentum": 38
+      "avg_momentum": 37
     },
     "FINX": {
       "name": "Financial Technology",
@@ -141,13 +141,13 @@
       "sector": "URA",
       "introduced_date": "2026-10-15",
       "latest_action": {
-        "date": "2026-10-15",
-        "text": "Read twice and referred to the Committee on Foreign Relations under authority of the order of the Senate of 09/30/2026."
+        "date": "2026-11-30",
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 739."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/221",
       "amendments_count": 0,
       "amendments_url": null,
-      "status": "Committee",
+      "status": "Introduced",
       "sponsor": {
         "name": "Sen. Merkley, Jeff [D-OR]",
         "party": "D",
@@ -156,7 +156,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 35,
+      "momentum": 23,
       "sector_trade_flag": false
     },
     {
@@ -406,7 +406,7 @@
       "committee_count": 1,
       "cosponsor_count": 19,
       "amendments": [],
-      "momentum": 31,
+      "momentum": 23,
       "sector_trade_flag": false
     },
     {
@@ -1006,7 +1006,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1031,7 +1031,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1056,7 +1056,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1185,56 +1185,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-S-5782",
-      "number": "S 5782",
-      "title": "A bill to provide for certain maps relating to the availability of broadband service and funding for broadband infrastructure deployment to be consolidated into a single online mapping tool, to provide for certain improvements with respect to broadband mapping data, and for other purposes.",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5782",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Ernst, Joni [R-IA]",
-        "party": "R",
-        "state": "IA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5797",
-      "number": "S 5797",
-      "title": "A bill to require the Secretary of Health and Human Services to establish a demonstration project to increase access to biosimilar biological products under the Medicare program.",
-      "sector": "XBI",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Read twice and referred to the Committee on Finance."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5797",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Bennet, Michael F. [D-CO]",
-        "party": "D",
-        "state": "CO"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": true
-    },
-    {
       "id": "119-S-4730",
       "number": "S 4730",
       "title": "Community College Agriculture Advancement Act of 2026",
@@ -1287,7 +1237,7 @@
     {
       "id": "119-S-5785",
       "number": "S 5785",
-      "title": "A bill to require the Securities and Exchange Commission to issue rules relating to the use of artificial intelligence by public companies, and for other purposes.",
+      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
       "sector": "SMH",
       "introduced_date": "2026-11-19",
       "latest_action": {
@@ -1485,31 +1435,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-S-5816",
-      "number": "S 5816",
-      "title": "A bill to amend the Agriculture Improvement Act of 2018 with respect to micro-grants for food security, and for other purposes.",
-      "sector": "MOO",
-      "introduced_date": "2026-11-20",
-      "latest_action": {
-        "date": "2026-11-20",
-        "text": "Read twice and referred to the Committee on Finance."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5816",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Schatz, Brian [D-HI]",
-        "party": "D",
-        "state": "HI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-11100",
       "number": "HR 11100",
       "title": "Digital Infrastructure Security Act of 2026",
@@ -1560,31 +1485,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-11145",
-      "number": "HR 11145",
-      "title": "To provide for the establishment of a U.S.-Kenya Agricultural and Critical Minerals Trade Partnership.",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-24",
-      "latest_action": {
-        "date": "2026-11-24",
-        "text": "Referred to the House Committee on Ways and Means."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11145",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Baird, James R. [R-IN-4]",
-        "party": "R",
-        "state": "IN"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-11118",
       "number": "HR 11118",
       "title": "Right-of-Way Infrastructure Development Act",
@@ -1627,6 +1527,106 @@
         "name": "Rep. Shreve, Jefferson [R-IN-6]",
         "party": "R",
         "state": "IN"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11127",
+      "number": "HR 11127",
+      "title": "Cyber Resilience for Critical Infrastructure Act",
+      "sector": "PAVE",
+      "introduced_date": "2026-11-19",
+      "latest_action": {
+        "date": "2026-11-19",
+        "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11127",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Whitesides, George [D-CA-27]",
+        "party": "D",
+        "state": "CA"
+      },
+      "committee_count": 2,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5829",
+      "number": "S 5829",
+      "title": "A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures.",
+      "sector": "CIBR",
+      "introduced_date": "2026-11-30",
+      "latest_action": {
+        "date": "2026-11-30",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5829",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Slotkin, Elissa [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5827",
+      "number": "S 5827",
+      "title": "A bill to prohibit data brokers from selling geolocation information on Department of Defense locations.",
+      "sector": "ITA",
+      "introduced_date": "2026-11-30",
+      "latest_action": {
+        "date": "2026-11-30",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5827",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Slotkin, Elissa [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5824",
+      "number": "S 5824",
+      "title": "A bill to establish requirements for human oversight of use of force by the Department of Defense, and for other purposes.",
+      "sector": "ITA",
+      "introduced_date": "2026-11-30",
+      "latest_action": {
+        "date": "2026-11-30",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Slotkin, Elissa [D-MI]",
+        "party": "D",
+        "state": "MI"
       },
       "committee_count": 1,
       "cosponsor_count": 0,
