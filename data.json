@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:26:03Z",
+  "generated_at": "2026-12-04T18:52:50Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -10,17 +10,17 @@
       "bill_count": 14,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 40
+      "avg_momentum": 39
     },
     "CIBR": {
       "name": "Cybersecurity",
       "short": "Cybersecurity",
       "etf": "CIBR",
       "color": "#3F7469",
-      "bill_count": 6,
+      "bill_count": 5,
       "trade_count": 0,
       "lobbying_count": 288,
-      "avg_momentum": 38
+      "avg_momentum": 36
     },
     "GRID": {
       "name": "Grid & Electrification",
@@ -57,10 +57,10 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 11,
+      "bill_count": 12,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 32
+      "avg_momentum": 33
     },
     "UFO": {
       "name": "Space",
@@ -90,7 +90,7 @@
       "bill_count": 3,
       "trade_count": 5,
       "lobbying_count": 300,
-      "avg_momentum": 40
+      "avg_momentum": 38
     },
     "ICLN": {
       "name": "Clean Energy",
@@ -100,7 +100,7 @@
       "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 165,
-      "avg_momentum": 32
+      "avg_momentum": 28
     },
     "MOO": {
       "name": "Agriculture",
@@ -741,8 +741,8 @@
       "sector": "PAVE",
       "introduced_date": "2026-11-11",
       "latest_action": {
-        "date": "2026-11-11",
-        "text": "Referred to the House Committee on Natural Resources."
+        "date": "2026-12-03",
+        "text": "Referred to the Subcommittee on Federal Lands."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11004",
       "amendments_count": 0,
@@ -756,7 +756,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 35,
+      "momentum": 43,
       "sector_trade_flag": false
     },
     {
@@ -1179,9 +1179,9 @@
         "state": "CA"
       },
       "committee_count": 1,
-      "cosponsor_count": 5,
+      "cosponsor_count": 6,
       "amendments": [],
-      "momentum": 45,
+      "momentum": 37,
       "sector_trade_flag": false
     },
     {
@@ -1256,7 +1256,7 @@
       "committee_count": 1,
       "cosponsor_count": 3,
       "amendments": [],
-      "momentum": 44,
+      "momentum": 36,
       "sector_trade_flag": true
     },
     {
@@ -1481,7 +1481,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1531,7 +1531,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1556,7 +1556,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1581,32 +1581,7 @@
       "committee_count": 2,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5829",
-      "number": "S 5829",
-      "title": "A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures.",
-      "sector": "CIBR",
-      "introduced_date": "2026-11-30",
-      "latest_action": {
-        "date": "2026-11-30",
-        "text": "Read twice and referred to the Committee on Armed Services."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5829",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Slotkin, Elissa [D-MI]",
-        "party": "D",
-        "state": "MI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1620,6 +1595,31 @@
         "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5827",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Slotkin, Elissa [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5824",
+      "number": "S 5824",
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "sector": "ITA",
+      "introduced_date": "2026-11-30",
+      "latest_action": {
+        "date": "2026-11-30",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
@@ -33033,6 +33033,54 @@
       "sector": "UFO",
       "ticker": "VSAT",
       "company": "Viasat",
+      "client_name": "VIASAT, INC.",
+      "registrant_name": "MERCURY PUBLIC AFFAIRS, LLC",
+      "filing_type": "Registration - Amendment",
+      "filing_period": "2nd Quarter (Apr 1 - June 30)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-03T19:09:09-05:00",
+      "issues": [
+        "Communications/Broadcasting/Radio/TV"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/4d981b7f-f313-4766-9b4c-c603f8a1496f/print/"
+    },
+    {
+      "sector": "UFO",
+      "ticker": "VSAT",
+      "company": "Viasat",
+      "client_name": "VIASAT, INC.",
+      "registrant_name": "MERCURY PUBLIC AFFAIRS, LLC",
+      "filing_type": "2nd Quarter - Amendment",
+      "filing_period": "2nd Quarter (Apr 1 - June 30)",
+      "filing_year": 2026,
+      "income": "50000.00",
+      "posted_date": "2026-12-03T19:06:22-05:00",
+      "issues": [
+        "Communications/Broadcasting/Radio/TV"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/c5c55394-caf8-4692-9822-a8beb1913d8b/print/"
+    },
+    {
+      "sector": "UFO",
+      "ticker": "VSAT",
+      "company": "Viasat",
+      "client_name": "VIASAT, INC.",
+      "registrant_name": "MERCURY PUBLIC AFFAIRS, LLC",
+      "filing_type": "3rd Quarter - Amendment",
+      "filing_period": "3rd Quarter (July 1 - Sep 30)",
+      "filing_year": 2026,
+      "income": "150000.00",
+      "posted_date": "2026-12-03T19:05:23-05:00",
+      "issues": [
+        "Communications/Broadcasting/Radio/TV"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/aafaeb3b-e6b0-4a40-9307-4060a7b4a144/print/"
+    },
+    {
+      "sector": "UFO",
+      "ticker": "VSAT",
+      "company": "Viasat",
       "client_name": "VIASAT INC",
       "registrant_name": "VIASAT, INC.",
       "filing_type": "3rd Quarter - Report (No Activity)",
@@ -33378,55 +33426,6 @@
         "Science/Technology"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/b67d2e7a-4dc1-490f-9214-dbfb41a228cc/print/"
-    },
-    {
-      "sector": "UFO",
-      "ticker": "VSAT",
-      "company": "Viasat",
-      "client_name": "VIASAT, INC.",
-      "registrant_name": "THE ARTEMIS GROUP, LLC (OKLAHOMA)",
-      "filing_type": "1st Quarter - Report",
-      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
-      "filing_year": 2026,
-      "income": "50000.00",
-      "posted_date": "2026-04-20T19:09:48-04:00",
-      "issues": [
-        "Defense",
-        "Telecommunications"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/b0849c08-e150-496e-9ced-9ad67e1c4770/print/"
-    },
-    {
-      "sector": "UFO",
-      "ticker": "VSAT",
-      "company": "Viasat",
-      "client_name": "VIASAT, INC.",
-      "registrant_name": "NELSON MULLINS RILEY & SCARBOROUGH",
-      "filing_type": "1st Quarter - Report",
-      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
-      "filing_year": 2026,
-      "income": "40000.00",
-      "posted_date": "2026-04-20T17:32:48-04:00",
-      "issues": [
-        "Aviation/Airlines/Airports"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/0391286e-f9aa-4a62-8f89-bfc4021d4cf1/print/"
-    },
-    {
-      "sector": "UFO",
-      "ticker": "VSAT",
-      "company": "Viasat",
-      "client_name": "VIASAT, INC.",
-      "registrant_name": "DLA PIPER LLP (US)",
-      "filing_type": "1st Quarter - Report",
-      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
-      "filing_year": 2026,
-      "income": "90000.00",
-      "posted_date": "2026-04-17T16:03:46-04:00",
-      "issues": [
-        "Defense"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/1fb35d29-8219-4805-9d38-3e8c64dab97d/print/"
     },
     {
       "sector": "UFO",
