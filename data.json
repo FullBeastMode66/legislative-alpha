@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:07:39Z",
+  "generated_at": "2026-12-07T23:45:16Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -17,7 +17,7 @@
       "short": "Cybersecurity",
       "etf": "CIBR",
       "color": "#3F7469",
-      "bill_count": 5,
+      "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 288,
       "avg_momentum": 36
@@ -50,7 +50,7 @@
       "bill_count": 4,
       "trade_count": 1,
       "lobbying_count": 316,
-      "avg_momentum": 38
+      "avg_momentum": 41
     },
     "ITA": {
       "name": "Defense",
@@ -67,10 +67,10 @@
       "short": "Space",
       "etf": "UFO",
       "color": "#4A5A6B",
-      "bill_count": 1,
+      "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 250,
-      "avg_momentum": 35
+      "avg_momentum": 39
     },
     "URA": {
       "name": "Uranium & Nuclear",
@@ -88,7 +88,7 @@
       "etf": "SMH",
       "color": "#B5533C",
       "bill_count": 3,
-      "trade_count": 5,
+      "trade_count": 3,
       "lobbying_count": 300,
       "avg_momentum": 38
     },
@@ -128,7 +128,7 @@
       "etf": null,
       "color": "#565F73",
       "bill_count": 0,
-      "trade_count": 33,
+      "trade_count": 17,
       "lobbying_count": 0,
       "avg_momentum": 0
     }
@@ -239,7 +239,7 @@
       "number": "HR 10796",
       "title": "United States-Israel Defense Technology Cooperation Act",
       "sector": "ITA",
-      "introduced_date": null,
+      "introduced_date": "2026-10-13",
       "latest_action": {
         "date": "2026-10-13",
         "text": "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
@@ -248,6 +248,13 @@
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE"
+      },
+      "committee_count": 2,
+      "cosponsor_count": 0,
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
@@ -282,7 +289,7 @@
       "number": "S 4655",
       "title": "Farm Credit Adjustment Act",
       "sector": "MOO",
-      "introduced_date": null,
+      "introduced_date": "2026-06-02",
       "latest_action": {
         "date": "2026-06-02",
         "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
@@ -291,6 +298,13 @@
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Cornyn, John [R-TX]",
+        "party": "R",
+        "state": "TX"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
@@ -300,7 +314,7 @@
       "number": "HR 10902",
       "title": "Safe Transit Act",
       "sector": "PAVE",
-      "introduced_date": null,
+      "introduced_date": "2026-10-22",
       "latest_action": {
         "date": "2026-10-22",
         "text": "Referred to the House Committee on Transportation and Infrastructure."
@@ -309,6 +323,13 @@
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
+        "party": "R",
+        "state": "NJ"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
@@ -511,7 +532,7 @@
       "cosponsor_count": 13,
       "amendments": [],
       "momentum": 40,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-S-4784",
@@ -543,7 +564,7 @@
       "number": "HR 10919",
       "title": "Safety Net Provider Drug Pricing Protection Act",
       "sector": "XBI",
-      "introduced_date": null,
+      "introduced_date": "2026-10-29",
       "latest_action": {
         "date": "2026-10-29",
         "text": "Referred to the House Committee on Energy and Commerce."
@@ -552,9 +573,16 @@
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bergman, Jack [R-MI-1]",
+        "party": "R",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 13,
       "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
+      "momentum": 40,
+      "sector_trade_flag": true
     },
     {
       "id": "119-HR-10949",
@@ -686,7 +714,7 @@
       "number": "HR 10987",
       "title": "Local Transmission Accountability Act",
       "sector": "GRID",
-      "introduced_date": null,
+      "introduced_date": "2026-11-10",
       "latest_action": {
         "date": "2026-11-10",
         "text": "Referred to the House Committee on Energy and Commerce."
@@ -695,6 +723,13 @@
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+        "party": "D",
+        "state": "VA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
@@ -1104,7 +1139,7 @@
       "number": "HR 8268",
       "title": "Biotechnology for All High School Students Act",
       "sector": "XBI",
-      "introduced_date": null,
+      "introduced_date": "2026-04-14",
       "latest_action": {
         "date": "2026-04-14",
         "text": "Referred to the House Committee on Science, Space, and Technology."
@@ -1113,8 +1148,15 @@
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
+      "sponsor": {
+        "name": "Rep. McBride, Sarah [D-DE-At Large]",
+        "party": "D",
+        "state": "DE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 10,
       "amendments": [],
-      "momentum": 35,
+      "momentum": 39,
       "sector_trade_flag": false
     },
     {
@@ -1216,31 +1258,6 @@
       "amendments": [],
       "momentum": 36,
       "sector_trade_flag": true
-    },
-    {
-      "id": "119-S-2866",
-      "number": "S 2866",
-      "title": "Cybersecurity in Agriculture Act of 2025",
-      "sector": "CIBR",
-      "introduced_date": "2025-09-18",
-      "latest_action": {
-        "date": "2025-09-18",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2866",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Budd, Ted [R-NC]",
-        "party": "R",
-        "state": "NC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 3,
-      "amendments": [],
-      "momentum": 36,
-      "sector_trade_flag": false
     },
     {
       "id": "119-S-2860",
@@ -1591,6 +1608,31 @@
       "amendments": [],
       "momentum": 43,
       "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11173",
+      "number": "HR 11173",
+      "title": "Apollo Space Era Memorial Authorization Act",
+      "sector": "UFO",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Referred to the House Committee on Natural Resources."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11173",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
     }
   ],
   "trades": [
@@ -1879,204 +1921,6 @@
       "type": "Sale (Partial)",
       "amount_range": "$1,001 - $15,000",
       "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "WMB",
-      "company": "Williams Companies, Inc. (The) Common StockOption Type: CallStrike price:$80.00Expires:2026-12-18",
-      "senator": "Alan Armstrong",
-      "transaction_date": "09/08/2026",
-      "filed_date": "10/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$250,001 - $500,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/6aa5ccb2-ff27-491a-9314-778b9ab37964/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "APTV",
-      "company": "Aptiv PLC Ordinary Shares",
-      "senator": "John Boozman",
-      "transaction_date": "09/25/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "senator": "John Boozman",
-      "transaction_date": "09/24/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "TLH",
-      "company": "iShares 10-20 Year Treasury Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/21/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "VEA",
-      "company": "Vanguard Developed Markets Index Fund - ETF Shares",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SPYM",
-      "company": "Tradr 2X Long SPY Monthly ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "EFA",
-      "company": "iShares MSCI EAFE ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CSCO",
-      "company": "Cisco Systems, Inc. - Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "09/24/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "O",
-      "company": "Realty Income Corporation Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "09/24/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "XTWO",
-      "company": "BondBloxx Bloomberg Two Year Target Duration US Treasury ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/21/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "GIGB",
-      "company": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "JMBS",
-      "company": "Janus Henderson Mortgage-Backed Securities ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "XFIV",
-      "company": "BondBloxx Bloomberg Five Year Target Duration US Treasury ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "MBB",
-      "company": "iShares MBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "IEF",
-      "company": "iShares 7-10 Year Treasury Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "TLH",
-      "company": "iShares 10-20 Year Treasury Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CMBS",
-      "company": "iShares CMBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "09/09/2026",
-      "filed_date": "10/21/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
     }
   ],
   "lobbying": [
@@ -28680,6 +28524,23 @@
       "sector": "ITA",
       "ticker": "BA",
       "company": "Boeing",
+      "client_name": "THE BOEING COMPANY",
+      "registrant_name": "TRELLIS POLICY GROUP LLC",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-05T11:43:28-05:00",
+      "issues": [
+        "Aerospace",
+        "Aviation/Airlines/Airports"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/02665de3-5275-4d29-9b98-6a67d14d325b/print/"
+    },
+    {
+      "sector": "ITA",
+      "ticker": "BA",
+      "company": "Boeing",
       "client_name": "BOEING COMPANY",
       "registrant_name": "THE LUGAR GROUP (FKA LUGAR HELLMANN GROUP)",
       "filing_type": "3rd Quarter - Report",
@@ -29112,22 +28973,6 @@
         "Defense"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/a6968d6b-3537-410f-82e2-c845c10b812a/print/"
-    },
-    {
-      "sector": "ITA",
-      "ticker": "BA",
-      "company": "Boeing",
-      "client_name": "BOEING COMPANY",
-      "registrant_name": "EMPIRE CONSULTING GROUP",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "50000.00",
-      "posted_date": "2026-07-16T12:21:28-04:00",
-      "issues": [
-        "Aviation/Airlines/Airports"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/dc23feb4-4e6d-4b24-aadd-772294326c5e/print/"
     },
     {
       "sector": "ITA",
@@ -35088,6 +34933,23 @@
       "sector": "UFO",
       "ticker": "BA",
       "company": "Boeing",
+      "client_name": "THE BOEING COMPANY",
+      "registrant_name": "TRELLIS POLICY GROUP LLC",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-05T11:43:28-05:00",
+      "issues": [
+        "Aerospace",
+        "Aviation/Airlines/Airports"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/02665de3-5275-4d29-9b98-6a67d14d325b/print/"
+    },
+    {
+      "sector": "UFO",
+      "ticker": "BA",
+      "company": "Boeing",
       "client_name": "BOEING COMPANY",
       "registrant_name": "THE LUGAR GROUP (FKA LUGAR HELLMANN GROUP)",
       "filing_type": "3rd Quarter - Report",
@@ -35520,22 +35382,6 @@
         "Defense"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/a6968d6b-3537-410f-82e2-c845c10b812a/print/"
-    },
-    {
-      "sector": "UFO",
-      "ticker": "BA",
-      "company": "Boeing",
-      "client_name": "BOEING COMPANY",
-      "registrant_name": "EMPIRE CONSULTING GROUP",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "50000.00",
-      "posted_date": "2026-07-16T12:21:28-04:00",
-      "issues": [
-        "Aviation/Airlines/Airports"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/dc23feb4-4e6d-4b24-aadd-772294326c5e/print/"
     },
     {
       "sector": "UFO",
