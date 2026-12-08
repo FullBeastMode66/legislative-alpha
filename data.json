@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:45:16Z",
+  "generated_at": "2026-12-08T21:55:08Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -27659,6 +27659,23 @@
       "ticker": "NOC",
       "company": "Northrop Grumman",
       "client_name": "NORTHROP GRUMMAN CORPORATION",
+      "registrant_name": "BRADLEY ARANT BOULT CUMMINGS LLP",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-08T11:38:29-05:00",
+      "issues": [
+        "Aerospace",
+        "Defense"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/098d2ad6-23d3-4e74-b379-4d6ec8819310/print/"
+    },
+    {
+      "sector": "ITA",
+      "ticker": "NOC",
+      "company": "Northrop Grumman",
+      "client_name": "NORTHROP GRUMMAN CORPORATION",
       "registrant_name": "POTOMAC CAPITOL ASSOCIATES, INC.",
       "filing_type": "3rd Quarter - Report",
       "filing_period": "3rd Quarter (July 1 - Sep 30)",
@@ -28070,22 +28087,6 @@
         "Intelligence"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/ee860ccc-2999-4885-9659-482be048e178/print/"
-    },
-    {
-      "sector": "ITA",
-      "ticker": "NOC",
-      "company": "Northrop Grumman",
-      "client_name": "NORTHROP GRUMMAN",
-      "registrant_name": "SKYLINE CAPITOL LLC",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "60000.00",
-      "posted_date": "2026-07-08T10:59:29-04:00",
-      "issues": [
-        "Defense"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/6d620d92-1fb6-4d45-a1e6-8d757c424a86/print/"
     },
     {
       "sector": "ITA",
@@ -30296,6 +30297,20 @@
       "sector": "ITA",
       "ticker": "AXON",
       "company": "Axon Enterprise",
+      "client_name": "AXON ENTERPRISE, INC.",
+      "registrant_name": "HUELLMANTEL & AFFILIATES",
+      "filing_type": "3rd Quarter - Report",
+      "filing_period": "3rd Quarter (July 1 - Sep 30)",
+      "filing_year": 2026,
+      "income": "60000.00",
+      "posted_date": "2026-12-04T14:56:22-05:00",
+      "issues": [],
+      "filing_url": "https://lda.gov/filings/public/filing/9663d79e-9bbd-457f-97e6-2f9ca38dc389/print/"
+    },
+    {
+      "sector": "ITA",
+      "ticker": "AXON",
+      "company": "Axon Enterprise",
       "client_name": "AXON ENTERPRISES",
       "registrant_name": "RAGNAR GROUP LLC",
       "filing_type": "3rd Quarter - Report",
@@ -30675,22 +30690,6 @@
         "Law Enforcement/Crime/Criminal Justice"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/fad580c4-403a-4c65-a588-c2a4d0fe7f20/print/"
-    },
-    {
-      "sector": "ITA",
-      "ticker": "AXON",
-      "company": "Axon Enterprise",
-      "client_name": "AXON ENTERPRISE, INC.",
-      "registrant_name": "EIS SOLUTIONS",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "25500.00",
-      "posted_date": "2026-07-20T18:07:19-04:00",
-      "issues": [
-        "Law Enforcement/Crime/Criminal Justice"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/71fe491b-821b-4cb6-b0e1-313d0fe568fc/print/"
     },
     {
       "sector": "ITA",
@@ -34501,6 +34500,23 @@
       "ticker": "NOC",
       "company": "Northrop Grumman",
       "client_name": "NORTHROP GRUMMAN CORPORATION",
+      "registrant_name": "BRADLEY ARANT BOULT CUMMINGS LLP",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-08T11:38:29-05:00",
+      "issues": [
+        "Aerospace",
+        "Defense"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/098d2ad6-23d3-4e74-b379-4d6ec8819310/print/"
+    },
+    {
+      "sector": "UFO",
+      "ticker": "NOC",
+      "company": "Northrop Grumman",
+      "client_name": "NORTHROP GRUMMAN CORPORATION",
       "registrant_name": "POTOMAC CAPITOL ASSOCIATES, INC.",
       "filing_type": "3rd Quarter - Report",
       "filing_period": "3rd Quarter (July 1 - Sep 30)",
@@ -34912,22 +34928,6 @@
         "Intelligence"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/ee860ccc-2999-4885-9659-482be048e178/print/"
-    },
-    {
-      "sector": "UFO",
-      "ticker": "NOC",
-      "company": "Northrop Grumman",
-      "client_name": "NORTHROP GRUMMAN",
-      "registrant_name": "SKYLINE CAPITOL LLC",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "60000.00",
-      "posted_date": "2026-07-08T10:59:29-04:00",
-      "issues": [
-        "Defense"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/6d620d92-1fb6-4d45-a1e6-8d757c424a86/print/"
     },
     {
       "sector": "UFO",
