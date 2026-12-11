@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:45:15Z",
+  "generated_at": "2026-12-11T03:13:08Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -47,20 +47,20 @@
       "short": "Biotech",
       "etf": "XBI",
       "color": "#2C6E8C",
-      "bill_count": 4,
+      "bill_count": 5,
       "trade_count": 1,
       "lobbying_count": 316,
-      "avg_momentum": 41
+      "avg_momentum": 42
     },
     "ITA": {
       "name": "Defense",
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 11,
+      "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 32
+      "avg_momentum": 33
     },
     "UFO": {
       "name": "Space",
@@ -70,7 +70,7 @@
       "bill_count": 1,
       "trade_count": 0,
       "lobbying_count": 250,
-      "avg_momentum": 35
+      "avg_momentum": 43
     },
     "URA": {
       "name": "Uranium & Nuclear",
@@ -128,7 +128,7 @@
       "etf": null,
       "color": "#565F73",
       "bill_count": 0,
-      "trade_count": 17,
+      "trade_count": 12,
       "lobbying_count": 0,
       "avg_momentum": 0
     }
@@ -185,31 +185,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-10849",
-      "number": "HR 10849",
-      "title": "Small Business and Defense Industrial Base Support Act",
-      "sector": "ITA",
-      "introduced_date": "2026-10-19",
-      "latest_action": {
-        "date": "2026-10-19",
-        "text": "Referred to the House Committee on Armed Services."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10849",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Goodlander, Maggie [D-NH-2]",
-        "party": "D",
-        "state": "NH"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-1721",
       "number": "HR 1721",
       "title": "Critical Infrastructure Manufacturing Feasibility Act",
@@ -232,31 +207,6 @@
       "cosponsor_count": 2,
       "amendments": [],
       "momentum": 93,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-10796",
-      "number": "HR 10796",
-      "title": "United States-Israel Defense Technology Cooperation Act",
-      "sector": "ITA",
-      "introduced_date": "2026-10-13",
-      "latest_action": {
-        "date": "2026-10-13",
-        "text": "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10796",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Bacon, Don [R-NE-2]",
-        "party": "R",
-        "state": "NE"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -579,9 +529,9 @@
         "state": "MI"
       },
       "committee_count": 1,
-      "cosponsor_count": 13,
+      "cosponsor_count": 14,
       "amendments": [],
-      "momentum": 40,
+      "momentum": 41,
       "sector_trade_flag": true
     },
     {
@@ -1385,31 +1335,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-2458",
-      "number": "HR 2458",
-      "title": "Secure Space Act of 2025",
-      "sector": "UFO",
-      "introduced_date": "2025-03-27",
-      "latest_action": {
-        "date": "2025-04-29",
-        "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/2458",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Pallone, Frank [D-NJ-6]",
-        "party": "D",
-        "state": "NJ"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-9464",
       "number": "HR 9464",
       "title": "To prohibit the Secretary of Agriculture from closing any research and development facility of the Forest Service.",
@@ -1630,6 +1555,81 @@
       },
       "committee_count": 1,
       "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5824",
+      "number": "S 5824",
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "sector": "ITA",
+      "introduced_date": "2026-11-30",
+      "latest_action": {
+        "date": "2026-11-30",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Slotkin, Elissa [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11173",
+      "number": "HR 11173",
+      "title": "Apollo Space Era Memorial Authorization Act",
+      "sector": "UFO",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Referred to the House Committee on Natural Resources."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11173",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5836",
+      "number": "S 5836",
+      "title": "Agricultural Biotechnology Advancement Act of 2026",
+      "sector": "XBI",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5836",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Budd, Ted [R-NC]",
+        "party": "R",
+        "state": "NC"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
       "amendments": [],
       "momentum": 43,
       "sector_trade_flag": false
@@ -1866,61 +1866,6 @@
       "type": "Sale (Full)",
       "amount_range": "$15,001 - $50,000",
       "report_url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "09/22/2026",
-      "filed_date": "10/26/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "09/18/2026",
-      "filed_date": "10/26/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "09/22/2026",
-      "filed_date": "10/26/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$15,001 - $50,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "09/18/2026",
-      "filed_date": "10/26/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$15,001 - $50,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "09/23/2026",
-      "filed_date": "10/26/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/e67780bf-56e4-46f0-a81e-574a701dd539/"
     }
   ],
   "lobbying": [
