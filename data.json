@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:13:08Z",
+  "generated_at": "2026-12-12T03:11:48Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,7 +7,7 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 13,
+      "bill_count": 12,
       "trade_count": 0,
       "lobbying_count": 362,
       "avg_momentum": 39
@@ -57,7 +57,7 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 10,
+      "bill_count": 9,
       "trade_count": 0,
       "lobbying_count": 300,
       "avg_momentum": 33
@@ -77,7 +77,7 @@
       "short": "Nuclear",
       "etf": "URA",
       "color": "#7A6A00",
-      "bill_count": 9,
+      "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 235,
       "avg_momentum": 37
@@ -87,10 +87,10 @@
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 4,
+      "bill_count": 5,
       "trade_count": 3,
       "lobbying_count": 300,
-      "avg_momentum": 37
+      "avg_momentum": 38
     },
     "ICLN": {
       "name": "Clean Energy",
@@ -277,31 +277,6 @@
         "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
         "party": "R",
         "state": "NJ"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-10904",
-      "number": "HR 10904",
-      "title": "American Cost of Living Defense Act",
-      "sector": "ITA",
-      "introduced_date": "2026-10-22",
-      "latest_action": {
-        "date": "2026-10-22",
-        "text": "Referred to the House Committee on the Judiciary."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10904",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
-        "party": "D",
-        "state": "VA"
       },
       "committee_count": 1,
       "cosponsor_count": 0,
@@ -560,6 +535,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-8969",
+      "number": "HR 8969",
+      "title": "Nuclear Forensics Authority Realignment Act",
+      "sector": "URA",
+      "introduced_date": "2026-05-21",
+      "latest_action": {
+        "date": "2026-05-22",
+        "text": "Referred to the Subcommittee on Emergency Management and Technology."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/8969",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Foster, Bill [D-IL-11]",
+        "party": "D",
+        "state": "IL"
+      },
+      "committee_count": 4,
+      "cosponsor_count": 2,
+      "amendments": [],
+      "momentum": 36,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-S-2808",
       "number": "S 2808",
       "title": "Fertilizer Research Act of 2025",
@@ -682,31 +682,6 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11004",
-      "number": "HR 11004",
-      "title": "To authorize the use of off-highway vehicles in certain areas of the Capitol Reef National Park, Utah.",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-11",
-      "latest_action": {
-        "date": "2026-12-03",
-        "text": "Referred to the Subcommittee on Federal Lands."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11004",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Maloy, Celeste [R-UT-2]",
-        "party": "R",
-        "state": "UT"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 43,
       "sector_trade_flag": false
     },
     {
@@ -1154,9 +1129,9 @@
         "state": "DE"
       },
       "committee_count": 1,
-      "cosponsor_count": 11,
+      "cosponsor_count": 13,
       "amendments": [],
-      "momentum": 39,
+      "momentum": 40,
       "sector_trade_flag": false
     },
     {
@@ -1329,7 +1304,7 @@
         "state": "VA"
       },
       "committee_count": 1,
-      "cosponsor_count": 10,
+      "cosponsor_count": 11,
       "amendments": [],
       "momentum": 19,
       "sector_trade_flag": false
@@ -1633,6 +1608,31 @@
       "amendments": [],
       "momentum": 43,
       "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5835",
+      "number": "S 5835",
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "sector": "SMH",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Peters, Gary C. [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
     }
   ],
   "trades": [
