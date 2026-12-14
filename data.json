@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:57:19Z",
+  "generated_at": "2026-12-14T01:42:28Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -47,10 +47,10 @@
       "short": "Biotech",
       "etf": "XBI",
       "color": "#2C6E8C",
-      "bill_count": 5,
+      "bill_count": 4,
       "trade_count": 1,
       "lobbying_count": 316,
-      "avg_momentum": 42
+      "avg_momentum": 44
     },
     "ITA": {
       "name": "Defense",
@@ -87,7 +87,7 @@
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 5,
+      "bill_count": 6,
       "trade_count": 3,
       "lobbying_count": 300,
       "avg_momentum": 38
@@ -358,56 +358,6 @@
       "amendments": [],
       "momentum": 18,
       "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-10861",
-      "number": "HR 10861",
-      "title": "Blocking Foreign Cellular Modules in Defense Systems Act of 2026",
-      "sector": "ITA",
-      "introduced_date": "2026-10-22",
-      "latest_action": {
-        "date": "2026-10-22",
-        "text": "Referred to the House Committee on Armed Services."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10861",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Biggs, Sheri [R-SC-3]",
-        "party": "R",
-        "state": "SC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-10859",
-      "number": "HR 10859",
-      "title": "Biotech Defense Act",
-      "sector": "XBI",
-      "introduced_date": "2026-10-22",
-      "latest_action": {
-        "date": "2026-10-22",
-        "text": "Referred to the Committee on Armed Services, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10859",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Biggs, Sheri [R-SC-3]",
-        "party": "R",
-        "state": "SC"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": true
     },
     {
       "id": "119-HR-5468",
@@ -1633,6 +1583,56 @@
       "amendments": [],
       "momentum": 43,
       "sector_trade_flag": true
+    },
+    {
+      "id": "119-S-4098",
+      "number": "S 4098",
+      "title": "Artificial Intelligence-Ready Data Act",
+      "sector": "SMH",
+      "introduced_date": "2026-03-16",
+      "latest_action": {
+        "date": "2026-03-16",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4098",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Budd, Ted [R-NC]",
+        "party": "R",
+        "state": "NC"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 2,
+      "amendments": [],
+      "momentum": 36,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11183",
+      "number": "HR 11183",
+      "title": "Defense Innovation Act of 2026",
+      "sector": "ITA",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Referred to the House Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11183",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Whitesides, George [D-CA-27]",
+        "party": "D",
+        "state": "CA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
     }
   ],
   "trades": [
