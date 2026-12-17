@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:55:57Z",
+  "generated_at": "2026-12-17T16:26:31Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -1585,6 +1585,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-S-4774",
+      "number": "S 4774",
+      "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+      "sector": "SMH",
+      "introduced_date": "2026-06-11",
+      "latest_action": {
+        "date": "2026-06-11",
+        "text": "Read twice and referred to the Committee on Rules and Administration."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Merkley, Jeff [D-OR]",
+        "party": "D",
+        "state": "OR"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 6,
+      "amendments": [],
+      "momentum": 37,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-S-5836",
       "number": "S 5836",
       "title": "Agricultural Biotechnology Advancement Act of 2026",
@@ -1608,31 +1633,6 @@
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5835",
-      "number": "S 5835",
-      "title": "Securing Semiconductor Supply Chains Act of 2025",
-      "sector": "SMH",
-      "introduced_date": "2026-12-01",
-      "latest_action": {
-        "date": "2026-12-01",
-        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Peters, Gary C. [D-MI]",
-        "party": "D",
-        "state": "MI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": true
     }
   ],
   "trades": [
