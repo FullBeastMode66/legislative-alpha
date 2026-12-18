@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:26:31Z",
+  "generated_at": "2026-12-18T16:15:20Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -38,7 +38,7 @@
       "etf": "QTUM",
       "color": "#6B5CA5",
       "bill_count": 1,
-      "trade_count": 5,
+      "trade_count": 4,
       "lobbying_count": 223,
       "avg_momentum": 23
     },
@@ -48,7 +48,7 @@
       "etf": "XBI",
       "color": "#2C6E8C",
       "bill_count": 5,
-      "trade_count": 1,
+      "trade_count": 0,
       "lobbying_count": 316,
       "avg_momentum": 40
     },
@@ -57,10 +57,10 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 8,
+      "bill_count": 7,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 30
+      "avg_momentum": 32
     },
     "UFO": {
       "name": "Space",
@@ -87,7 +87,7 @@
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 5,
+      "bill_count": 6,
       "trade_count": 3,
       "lobbying_count": 300,
       "avg_momentum": 37
@@ -482,7 +482,7 @@
       "cosponsor_count": 14,
       "amendments": [],
       "momentum": 41,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-9755",
@@ -582,31 +582,6 @@
       "cosponsor_count": 8,
       "amendments": [],
       "momentum": 38,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HRES-1655",
-      "number": "HRES 1655",
-      "title": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.",
-      "sector": "ITA",
-      "introduced_date": "2026-11-10",
-      "latest_action": {
-        "date": "2026-11-10",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1655",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Introduced",
-      "sponsor": {
-        "name": "Rep. Massie, Thomas [R-KY-4]",
-        "party": "R",
-        "state": "KY"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 15,
       "sector_trade_flag": false
     },
     {
@@ -1429,9 +1404,9 @@
         "state": "CA"
       },
       "committee_count": 1,
-      "cosponsor_count": 1,
+      "cosponsor_count": 3,
       "amendments": [],
-      "momentum": 35,
+      "momentum": 36,
       "sector_trade_flag": false
     },
     {
@@ -1633,6 +1608,31 @@
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5835",
+      "number": "S 5835",
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "sector": "SMH",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Peters, Gary C. [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 35,
+      "sector_trade_flag": true
     }
   ],
   "trades": [
@@ -1855,28 +1855,6 @@
       "type": "Sale (Partial)",
       "amount_range": "$1,001 - $15,000",
       "report_url": "https://efdsearch.senate.gov/search/view/ptr/a89c0c6b-4c12-4955-98f9-3a54ca52d8a3/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "MSFT",
-      "company": "Microsoft",
-      "senator": "Sheldon Whitehouse",
-      "transaction_date": "10/15/2026",
-      "filed_date": "11/02/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/"
-    },
-    {
-      "sector": "XBI",
-      "ticker": "AMGN",
-      "company": "Amgen",
-      "senator": "Sheldon Whitehouse",
-      "transaction_date": "10/15/2026",
-      "filed_date": "11/02/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$15,001 - $50,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/"
     }
   ],
   "lobbying": [
@@ -3935,6 +3913,23 @@
       "ticker": "DE",
       "company": "Deere & Company",
       "client_name": "JOHN DEERE",
+      "registrant_name": "INVARIANT LLC",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-17T18:26:57-05:00",
+      "issues": [
+        "Agriculture",
+        "Trade (domestic/foreign)"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/f16a4aae-3210-41a4-8bb4-dc34fb47fdc5/print/"
+    },
+    {
+      "sector": "PAVE",
+      "ticker": "DE",
+      "company": "Deere & Company",
+      "client_name": "JOHN DEERE",
       "registrant_name": "THEGROUP DC, LLC",
       "filing_type": "3rd Quarter - Termination",
       "filing_period": "3rd Quarter (July 1 - Sep 30)",
@@ -4368,22 +4363,6 @@
         "Transportation"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/17de48b4-2bfe-43d1-9715-e39281ab4c84/print/"
-    },
-    {
-      "sector": "PAVE",
-      "ticker": "DE",
-      "company": "Deere & Company",
-      "client_name": "JOHN DEERE",
-      "registrant_name": "THEGROUP DC, LLC",
-      "filing_type": "4th Quarter - Report",
-      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
-      "filing_year": 2024,
-      "income": "70000.00",
-      "posted_date": "2025-01-21T14:11:03-05:00",
-      "issues": [
-        "Agriculture"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/8d029479-c81f-4ac5-82f3-e151b0b5aed1/print/"
     },
     {
       "sector": "PAVE",
@@ -25636,6 +25615,23 @@
       "ticker": "SRPT",
       "company": "Sarepta Therapeutics",
       "client_name": "SAREPTA THERAPEUTICS, INC.",
+      "registrant_name": "SAREPTA THERAPEUTICS, INC.",
+      "filing_type": "1st Quarter - Amendment",
+      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-17T15:21:24-05:00",
+      "issues": [
+        "Health Issues",
+        "Science/Technology"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/5737aef3-cc49-4b76-a056-e906e9733c52/print/"
+    },
+    {
+      "sector": "XBI",
+      "ticker": "SRPT",
+      "company": "Sarepta Therapeutics",
+      "client_name": "SAREPTA THERAPEUTICS, INC.",
       "registrant_name": "AKIN GUMP STRAUSS HAUER & FELD",
       "filing_type": "Registration",
       "filing_period": "4th Quarter (Oct 1 - Dec 31)",
@@ -26056,25 +26052,6 @@
         "Medicare/Medicaid"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/bdd4571e-c387-464f-b1c7-276fe87f23ee/print/"
-    },
-    {
-      "sector": "XBI",
-      "ticker": "SRPT",
-      "company": "Sarepta Therapeutics",
-      "client_name": "SAREPTA THERAPEUTICS, INC.",
-      "registrant_name": "SAREPTA THERAPEUTICS, INC.",
-      "filing_type": "4th Quarter - Report",
-      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
-      "filing_year": 2024,
-      "income": null,
-      "posted_date": "2025-01-16T19:49:14-05:00",
-      "issues": [
-        "Health Issues",
-        "Pharmacy",
-        "Science/Technology",
-        "Taxation/Internal Revenue Code"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/153adb42-d3ca-44fb-bb7c-d6436c70c1bc/print/"
     },
     {
       "sector": "XBI",
@@ -26785,6 +26762,29 @@
       "sector": "ITA",
       "ticker": "LMT",
       "company": "Lockheed Martin",
+      "client_name": "LOCKHEED MARTIN CORPORATION",
+      "registrant_name": "LOCKHEED MARTIN CORPORATION",
+      "filing_type": "1st Quarter - Amendment",
+      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
+      "filing_year": 2025,
+      "income": null,
+      "posted_date": "2026-12-17T16:34:13-05:00",
+      "issues": [
+        "Aerospace",
+        "Budget/Appropriations",
+        "Defense",
+        "Disaster Planning/Emergencies",
+        "Small Business",
+        "Taxation/Internal Revenue Code",
+        "Telecommunications",
+        "Trade (domestic/foreign)"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/da51cbb5-4500-4d04-b4cf-a35d9a622ac4/print/"
+    },
+    {
+      "sector": "ITA",
+      "ticker": "LMT",
+      "company": "Lockheed Martin",
       "client_name": "LOCKHEED MARTIN AERONAUTIC SECTOR",
       "registrant_name": "MARSHALL BRACHMAN",
       "filing_type": "4th Quarter - Termination (No Activity)",
@@ -27196,22 +27196,6 @@
         "Defense"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/3595478f-2ea8-4924-8e7b-fd2908c79b20/print/"
-    },
-    {
-      "sector": "ITA",
-      "ticker": "LMT",
-      "company": "Lockheed Martin",
-      "client_name": "LOCKHEED MARTIN CORPORATION",
-      "registrant_name": "HOLLY STRATEGIES INCORPORATED",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "30000.00",
-      "posted_date": "2026-07-20T10:40:34-04:00",
-      "issues": [
-        "Defense"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/aadd5d86-0b45-4a0d-841c-2f30c686d3ac/print/"
     },
     {
       "sector": "ITA",
@@ -34023,6 +34007,29 @@
       "sector": "UFO",
       "ticker": "LMT",
       "company": "Lockheed Martin",
+      "client_name": "LOCKHEED MARTIN CORPORATION",
+      "registrant_name": "LOCKHEED MARTIN CORPORATION",
+      "filing_type": "1st Quarter - Amendment",
+      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
+      "filing_year": 2025,
+      "income": null,
+      "posted_date": "2026-12-17T16:34:13-05:00",
+      "issues": [
+        "Aerospace",
+        "Budget/Appropriations",
+        "Defense",
+        "Disaster Planning/Emergencies",
+        "Small Business",
+        "Taxation/Internal Revenue Code",
+        "Telecommunications",
+        "Trade (domestic/foreign)"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/da51cbb5-4500-4d04-b4cf-a35d9a622ac4/print/"
+    },
+    {
+      "sector": "UFO",
+      "ticker": "LMT",
+      "company": "Lockheed Martin",
       "client_name": "LOCKHEED MARTIN AERONAUTIC SECTOR",
       "registrant_name": "MARSHALL BRACHMAN",
       "filing_type": "4th Quarter - Termination (No Activity)",
@@ -34434,22 +34441,6 @@
         "Defense"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/3595478f-2ea8-4924-8e7b-fd2908c79b20/print/"
-    },
-    {
-      "sector": "UFO",
-      "ticker": "LMT",
-      "company": "Lockheed Martin",
-      "client_name": "LOCKHEED MARTIN CORPORATION",
-      "registrant_name": "HOLLY STRATEGIES INCORPORATED",
-      "filing_type": "2nd Quarter - Report",
-      "filing_period": "2nd Quarter (Apr 1 - June 30)",
-      "filing_year": 2026,
-      "income": "30000.00",
-      "posted_date": "2026-07-20T10:40:34-04:00",
-      "issues": [
-        "Defense"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/aadd5d86-0b45-4a0d-841c-2f30c686d3ac/print/"
     },
     {
       "sector": "UFO",
@@ -48356,6 +48347,23 @@
       "ticker": "DE",
       "company": "Deere & Company",
       "client_name": "JOHN DEERE",
+      "registrant_name": "INVARIANT LLC",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-17T18:26:57-05:00",
+      "issues": [
+        "Agriculture",
+        "Trade (domestic/foreign)"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/f16a4aae-3210-41a4-8bb4-dc34fb47fdc5/print/"
+    },
+    {
+      "sector": "MOO",
+      "ticker": "DE",
+      "company": "Deere & Company",
+      "client_name": "JOHN DEERE",
       "registrant_name": "THEGROUP DC, LLC",
       "filing_type": "3rd Quarter - Termination",
       "filing_period": "3rd Quarter (July 1 - Sep 30)",
@@ -48789,22 +48797,6 @@
         "Transportation"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/17de48b4-2bfe-43d1-9715-e39281ab4c84/print/"
-    },
-    {
-      "sector": "MOO",
-      "ticker": "DE",
-      "company": "Deere & Company",
-      "client_name": "JOHN DEERE",
-      "registrant_name": "THEGROUP DC, LLC",
-      "filing_type": "4th Quarter - Report",
-      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
-      "filing_year": 2024,
-      "income": "70000.00",
-      "posted_date": "2025-01-21T14:11:03-05:00",
-      "issues": [
-        "Agriculture"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/8d029479-c81f-4ac5-82f3-e151b0b5aed1/print/"
     },
     {
       "sector": "MOO",
