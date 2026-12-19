@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:15:20Z",
+  "generated_at": "2026-12-19T15:32:00Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,10 +7,10 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 12,
+      "bill_count": 11,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 39
+      "avg_momentum": 38
     },
     "CIBR": {
       "name": "Cybersecurity",
@@ -20,7 +20,7 @@
       "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 288,
-      "avg_momentum": 36
+      "avg_momentum": 38
     },
     "GRID": {
       "name": "Grid & Electrification",
@@ -50,27 +50,27 @@
       "bill_count": 5,
       "trade_count": 0,
       "lobbying_count": 316,
-      "avg_momentum": 40
+      "avg_momentum": 42
     },
     "ITA": {
       "name": "Defense",
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 7,
+      "bill_count": 8,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 32
+      "avg_momentum": 36
     },
     "UFO": {
       "name": "Space",
       "short": "Space",
       "etf": "UFO",
       "color": "#4A5A6B",
-      "bill_count": 1,
+      "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 250,
-      "avg_momentum": 35
+      "avg_momentum": 33
     },
     "URA": {
       "name": "Uranium & Nuclear",
@@ -87,7 +87,7 @@
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 6,
+      "bill_count": 5,
       "trade_count": 3,
       "lobbying_count": 300,
       "avg_momentum": 37
@@ -210,6 +210,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-6317",
+      "number": "HR 6317",
+      "title": "To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the \"Patricia Paige Post Office\".",
+      "sector": "PAVE",
+      "introduced_date": "2025-11-25",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Presented to President."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/6317",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Introduced",
+      "sponsor": {
+        "name": "Rep. Wittman, Robert J. [R-VA-1]",
+        "party": "R",
+        "state": "VA"
+      },
+      "committee_count": 2,
+      "cosponsor_count": 10,
+      "amendments": [],
+      "momentum": 27,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-HR-10873",
       "number": "HR 10873",
       "title": "AI Cyber Defense Act",
@@ -232,6 +257,156 @@
       "cosponsor_count": 3,
       "amendments": [],
       "momentum": 36,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6065",
+      "number": "S 6065",
+      "title": "A bill to require the Secretary of Health and Human Services, acting through the Assistant Secretary for Strategic Preparedness and Response, to use advance market commitments and offtake agreements to support biotechnology, and for other purposes.",
+      "sector": "XBI",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6065",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Markey, Edward J. [D-MA]",
+        "party": "D",
+        "state": "MA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6080",
+      "number": "S 6080",
+      "title": "A bill to require the Secretary of Defense to initiate certain removal actions with respect to perfluoroalkyl and polyfluoroalkyl substances, and for other purposes.",
+      "sector": "ITA",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6080",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Peters, Gary C. [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6079",
+      "number": "S 6079",
+      "title": "A bill to amend title 10, United States Code, to require the provision of notice to certain entities regarding updates made to the public dashboard of the Department of Defense on remediation of perfluoroalkyl and polyfluoroalkyl substances, and for other purposes.",
+      "sector": "ITA",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6079",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Peters, Gary C. [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6075",
+      "number": "S 6075",
+      "title": "A bill to reauthorize the Cybersecurity Act of 2015.",
+      "sector": "CIBR",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6075",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Peters, Gary C. [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6066",
+      "number": "S 6066",
+      "title": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "sector": "UFO",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Foreign Relations."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Blackburn, Marsha [R-TN]",
+        "party": "R",
+        "state": "TN"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6077",
+      "number": "S 6077",
+      "title": "A bill to require the Secretary of Defense to increase the limitation on the combined sum of purchase orders for technical assistance for public participation in defense environmental restoration activities, and for other purposes.",
+      "sector": "ITA",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6077",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Peters, Gary C. [D-MI]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
       "sector_trade_flag": false
     },
     {
@@ -285,31 +460,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-10902",
-      "number": "HR 10902",
-      "title": "Safe Transit Act",
-      "sector": "PAVE",
-      "introduced_date": "2026-10-22",
-      "latest_action": {
-        "date": "2026-10-22",
-        "text": "Referred to the House Committee on Transportation and Infrastructure."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10902",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
-        "party": "R",
-        "state": "NJ"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-10912",
       "number": "HR 10912",
       "title": "Fast Tracking European Investment in Ukraine\u2019s Defense Act",
@@ -357,6 +507,31 @@
       "cosponsor_count": 19,
       "amendments": [],
       "momentum": 23,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-8881",
+      "number": "HR 8881",
+      "title": "SBA Artificial Intelligence Utilization Act of 2026",
+      "sector": "SMH",
+      "introduced_date": "2026-05-19",
+      "latest_action": {
+        "date": "2026-06-24",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Finstad, Brad [R-MN-1]",
+        "party": "R",
+        "state": "MN"
+      },
+      "committee_count": 2,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -432,6 +607,31 @@
       "cosponsor_count": 13,
       "amendments": [],
       "momentum": 40,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-6084",
+      "number": "S 6084",
+      "title": "Space Ready Let's Go Act",
+      "sector": "UFO",
+      "introduced_date": "2026-12-18",
+      "latest_action": {
+        "date": "2026-12-18",
+        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Introduced",
+      "sponsor": {
+        "name": "Sen. Moody, Ashley [R-FL]",
+        "party": "R",
+        "state": "FL"
+      },
+      "committee_count": 0,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 23,
       "sector_trade_flag": false
     },
     {
@@ -1433,206 +1633,6 @@
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11119",
-      "number": "HR 11119",
-      "title": "Freight Rail Cybersecurity Enhancement Act",
-      "sector": "CIBR",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Homeland Security."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11119",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Shreve, Jefferson [R-IN-6]",
-        "party": "R",
-        "state": "IN"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11127",
-      "number": "HR 11127",
-      "title": "Cyber Resilience for Critical Infrastructure Act",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11127",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Whitesides, George [D-CA-27]",
-        "party": "D",
-        "state": "CA"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5827",
-      "number": "S 5827",
-      "title": "A bill to prohibit data brokers from selling geolocation information on Department of Defense locations.",
-      "sector": "ITA",
-      "introduced_date": "2026-11-30",
-      "latest_action": {
-        "date": "2026-11-30",
-        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5827",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Slotkin, Elissa [D-MI]",
-        "party": "D",
-        "state": "MI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5824",
-      "number": "S 5824",
-      "title": "Defense Artificial Intelligence Oversight Act of 2026",
-      "sector": "ITA",
-      "introduced_date": "2026-11-30",
-      "latest_action": {
-        "date": "2026-11-30",
-        "text": "Read twice and referred to the Committee on Armed Services."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Slotkin, Elissa [D-MI]",
-        "party": "D",
-        "state": "MI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11173",
-      "number": "HR 11173",
-      "title": "Apollo Space Era Memorial Authorization Act",
-      "sector": "UFO",
-      "introduced_date": "2026-12-01",
-      "latest_action": {
-        "date": "2026-12-01",
-        "text": "Referred to the House Committee on Natural Resources."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11173",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Bacon, Don [R-NE-2]",
-        "party": "R",
-        "state": "NE"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-4774",
-      "number": "S 4774",
-      "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
-      "sector": "SMH",
-      "introduced_date": "2026-06-11",
-      "latest_action": {
-        "date": "2026-06-11",
-        "text": "Read twice and referred to the Committee on Rules and Administration."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Merkley, Jeff [D-OR]",
-        "party": "D",
-        "state": "OR"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 6,
-      "amendments": [],
-      "momentum": 37,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5836",
-      "number": "S 5836",
-      "title": "Agricultural Biotechnology Advancement Act of 2026",
-      "sector": "XBI",
-      "introduced_date": "2026-12-01",
-      "latest_action": {
-        "date": "2026-12-01",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5836",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Budd, Ted [R-NC]",
-        "party": "R",
-        "state": "NC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5835",
-      "number": "S 5835",
-      "title": "Securing Semiconductor Supply Chains Act of 2025",
-      "sector": "SMH",
-      "introduced_date": "2026-12-01",
-      "latest_action": {
-        "date": "2026-12-01",
-        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Peters, Gary C. [D-MI]",
-        "party": "D",
-        "state": "MI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": true
     }
   ],
   "trades": [
@@ -14951,6 +14951,22 @@
       "sector": "GRID",
       "ticker": "AEP",
       "company": "American Electric Power",
+      "client_name": "AMERICAN ELECTRIC POWER COMPANY, INC.",
+      "registrant_name": "MEHLMAN CONSULTING, INC.",
+      "filing_type": "Registration",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-18T11:59:18-05:00",
+      "issues": [
+        "Energy/Nuclear"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/d944fa0a-9136-4115-9136-6d5590b03951/print/"
+    },
+    {
+      "sector": "GRID",
+      "ticker": "AEP",
+      "company": "American Electric Power",
       "client_name": "AMERICAN ELECTRIC POWER",
       "registrant_name": "MR. BRIAN KELLY",
       "filing_type": "3rd Quarter - Report",
@@ -15371,22 +15387,6 @@
         "Utilities"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/519bdcff-f328-4447-a349-e44ff58c6a72/print/"
-    },
-    {
-      "sector": "GRID",
-      "ticker": "AEP",
-      "company": "American Electric Power",
-      "client_name": "AMERICAN ELECTRIC POWER SERVICE CORPORATION",
-      "registrant_name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-      "filing_type": "1st Quarter - Report",
-      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
-      "filing_year": 2026,
-      "income": "60000.00",
-      "posted_date": "2026-04-15T12:09:14-04:00",
-      "issues": [
-        "Taxation/Internal Revenue Code"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/83ca77d6-194e-4b4b-95d1-17ae4914c9aa/print/"
     },
     {
       "sector": "GRID",
@@ -22642,7 +22642,25 @@
       "ticker": "AMGN",
       "company": "Amgen",
       "client_name": "AMGEN",
-      "registrant_name": "DAN CRIPPEN",
+      "registrant_name": "MR. DAN CRIPPEN",
+      "filing_type": "1st Quarter - Report",
+      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
+      "filing_year": 2026,
+      "income": "150000.00",
+      "posted_date": "2026-12-18T11:32:42-05:00",
+      "issues": [
+        "Economics/Economic Development",
+        "Government Issues",
+        "Pharmacy"
+      ],
+      "filing_url": "https://lda.gov/filings/public/filing/067eb326-993a-412e-be13-4bd3f425fef5/print/"
+    },
+    {
+      "sector": "XBI",
+      "ticker": "AMGN",
+      "company": "Amgen",
+      "client_name": "AMGEN",
+      "registrant_name": "MR. DAN CRIPPEN",
       "filing_type": "3rd Quarter - Report (No Activity)",
       "filing_period": "3rd Quarter (July 1 - Sep 30)",
       "filing_year": 2026,
@@ -23045,22 +23063,6 @@
         "Taxation/Internal Revenue Code"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/59e4cb4d-9d35-4b07-bac1-d175437fad25/print/"
-    },
-    {
-      "sector": "XBI",
-      "ticker": "AMGN",
-      "company": "Amgen",
-      "client_name": "AMGEN",
-      "registrant_name": "CAPITOL TAX PARTNERS, LLP",
-      "filing_type": "3rd Quarter - Report",
-      "filing_period": "3rd Quarter (July 1 - Sep 30)",
-      "filing_year": 2026,
-      "income": "60000.00",
-      "posted_date": "2026-10-16T15:46:06-04:00",
-      "issues": [
-        "Taxation/Internal Revenue Code"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/44fa26a8-cebb-480d-a7d6-909e3beab8ed/print/"
     },
     {
       "sector": "XBI",
