@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:50:25Z",
+  "generated_at": "2026-12-22T17:34:17Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,10 +7,10 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 9,
+      "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 39
+      "avg_momentum": 44
     },
     "CIBR": {
       "name": "Cybersecurity",
@@ -27,7 +27,7 @@
       "short": "Grid",
       "etf": "GRID",
       "color": "#9B4638",
-      "bill_count": 4,
+      "bill_count": 3,
       "trade_count": 0,
       "lobbying_count": 265,
       "avg_momentum": 35
@@ -47,7 +47,7 @@
       "short": "Biotech",
       "etf": "XBI",
       "color": "#2C6E8C",
-      "bill_count": 5,
+      "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 316,
       "avg_momentum": 42
@@ -57,10 +57,10 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 9,
+      "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 35
+      "avg_momentum": 37
     },
     "UFO": {
       "name": "Space",
@@ -77,20 +77,20 @@
       "short": "Nuclear",
       "etf": "URA",
       "color": "#7A6A00",
-      "bill_count": 9,
+      "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 235,
-      "avg_momentum": 37
+      "avg_momentum": 38
     },
     "SMH": {
       "name": "Semiconductors & AI",
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 6,
+      "bill_count": 10,
       "trade_count": 3,
       "lobbying_count": 300,
-      "avg_momentum": 35
+      "avg_momentum": 40
     },
     "ICLN": {
       "name": "Clean Energy",
@@ -100,17 +100,17 @@
       "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 165,
-      "avg_momentum": 28
+      "avg_momentum": 31
     },
     "MOO": {
       "name": "Agriculture",
       "short": "Agriculture",
       "etf": "MOO",
       "color": "#8A7A3C",
-      "bill_count": 7,
+      "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 209,
-      "avg_momentum": 36
+      "avg_momentum": 37
     },
     "FINX": {
       "name": "Financial Technology",
@@ -616,8 +616,8 @@
       "sector": "UFO",
       "introduced_date": "2026-12-18",
       "latest_action": {
-        "date": "2026-12-18",
-        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+        "date": "2026-12-21",
+        "text": "Held at the desk."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
       "amendments_count": 0,
@@ -641,8 +641,8 @@
       "sector": "SMH",
       "introduced_date": "2026-12-20",
       "latest_action": {
-        "date": "2026-12-20",
-        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent."
+        "date": "2026-12-21",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
       "amendments_count": 0,
@@ -1110,6 +1110,56 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11453",
+      "number": "HR 11453",
+      "title": "AI Safety Commission Act",
+      "sector": "SMH",
+      "introduced_date": "2026-12-15",
+      "latest_action": {
+        "date": "2026-12-15",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11453",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Menendez, Robert [D-NJ-8]",
+        "party": "D",
+        "state": "NJ"
+      },
+      "committee_count": 3,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
+      "id": "119-HR-11449",
+      "number": "HR 11449",
+      "title": "CTEP Reauthorization and Russian Nuclear Energy Act",
+      "sector": "URA",
+      "introduced_date": "2026-12-15",
+      "latest_action": {
+        "date": "2026-12-15",
+        "text": "Referred to the House Committee on Financial Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11449",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Lynch, Stephen F. [D-MA-8]",
+        "party": "D",
+        "state": "MA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-HR-5549",
       "number": "HR 5549",
       "title": "Efficient Nuclear Licensing Hearings Act",
@@ -1210,6 +1260,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11436",
+      "number": "HR 11436",
+      "title": "Reclaiming the Solar Supply Chain Act of 2026",
+      "sector": "ICLN",
+      "introduced_date": "2026-12-15",
+      "latest_action": {
+        "date": "2026-12-15",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11436",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Dingell, Debbie [D-MI-6]",
+        "party": "D",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-HR-11046",
       "number": "HR 11046",
       "title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
@@ -1235,6 +1310,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11554",
+      "number": "HR 11554",
+      "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
+      "sector": "SMH",
+      "introduced_date": "2026-12-17",
+      "latest_action": {
+        "date": "2026-12-17",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+        "party": "R",
+        "state": "NY"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
       "id": "119-S-5733",
       "number": "S 5733",
       "title": "High-Capacity Grid Act",
@@ -1257,6 +1357,106 @@
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 35,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HRES-1710",
+      "number": "HRES 1710",
+      "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
+      "sector": "SMH",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Science, Space, and Technology."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1710",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Huizenga, Bill [R-MI-4]",
+        "party": "R",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
+      "id": "119-HR-11582",
+      "number": "HR 11582",
+      "title": "To amend the Food and Nutrition Act of 2008 to allow the Secretary of Agriculture, at the request of a State agency, to carry out a demonstration project in that State regarding staffing flexibility under the supplemental nutrition assistance program, and for other purposes.",
+      "sector": "MOO",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11582",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11604",
+      "number": "HR 11604",
+      "title": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes.",
+      "sector": "SMH",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, Energy and Commerce, Small Business, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11604",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Magaziner, Seth [D-RI-2]",
+        "party": "D",
+        "state": "RI"
+      },
+      "committee_count": 5,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
+      "id": "119-HR-11594",
+      "number": "HR 11594",
+      "title": "To direct the Secretary of Defense to publish a Department-wide best practices guide for individuals seeking to establish and operate a Family Child Care home on a military installation, and for other purposes.",
+      "sector": "ITA",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11594",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Elfreth, Sarah [D-MD-3]",
+        "party": "D",
+        "state": "MD"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
       "sector_trade_flag": false
     },
     {
@@ -1285,6 +1485,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11607",
+      "number": "HR 11607",
+      "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+      "sector": "SMH",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Oversight and Government Reform."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Panetta, Jimmy [D-CA-19]",
+        "party": "D",
+        "state": "CA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
       "id": "119-HR-9613",
       "number": "HR 9613",
       "title": "Nuclear Advisory Committee Reform Act",
@@ -1310,6 +1535,81 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11580",
+      "number": "HR 11580",
+      "title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes.",
+      "sector": "SMH",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Foreign Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11580",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Huizenga, Bill [R-MI-4]",
+        "party": "R",
+        "state": "MI"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
+      "id": "119-HR-11600",
+      "number": "HR 11600",
+      "title": "Cold War Nuclear Weapons Technician Veteran Act of 2026",
+      "sector": "URA",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Veterans' Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11600",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Horsford, Steven [D-NV-4]",
+        "party": "D",
+        "state": "NV"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11595",
+      "number": "HR 11595",
+      "title": "To amend the National Defense Authorization Act for Fiscal Year 2023 to extend the assessments and reports of the Comptroller General of the United States relating to compliance with procurement requirements relating to rare earth elements and strategic and critical materials, and for other purposes.",
+      "sector": "ITA",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11595",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Elfreth, Sarah [D-MD-3]",
+        "party": "D",
+        "state": "MD"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-HR-9612",
       "number": "HR 9612",
       "title": "American Enrichment Deployment Act",
@@ -1332,306 +1632,6 @@
       "cosponsor_count": 6,
       "amendments": [],
       "momentum": 37,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-3106",
-      "number": "S 3106",
-      "title": "No Nuclear Testing Without Approval Act",
-      "sector": "URA",
-      "introduced_date": "2025-11-05",
-      "latest_action": {
-        "date": "2025-11-05",
-        "text": "Read twice and referred to the Committee on Armed Services."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3106",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Cortez Masto, Catherine [D-NV]",
-        "party": "D",
-        "state": "NV"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 5,
-      "amendments": [],
-      "momentum": 37,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-8268",
-      "number": "HR 8268",
-      "title": "Biotechnology for All High School Students Act",
-      "sector": "XBI",
-      "introduced_date": "2026-04-14",
-      "latest_action": {
-        "date": "2026-04-14",
-        "text": "Referred to the House Committee on Science, Space, and Technology."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/8268",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. McBride, Sarah [D-DE-At Large]",
-        "party": "D",
-        "state": "DE"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 13,
-      "amendments": [],
-      "momentum": 40,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11086",
-      "number": "HR 11086",
-      "title": "Plug-In Solar Savings Act of 2026",
-      "sector": "ICLN",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11086",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Barrag\u00e1n, Nanette Diaz [D-CA-44]",
-        "party": "D",
-        "state": "CA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 6,
-      "amendments": [],
-      "momentum": 37,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-2381",
-      "number": "S 2381",
-      "title": "PROACTIV Artificial Intelligence Data Act of 2025",
-      "sector": "SMH",
-      "introduced_date": "2025-07-22",
-      "latest_action": {
-        "date": "2025-07-22",
-        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2381",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Cornyn, John [R-TX]",
-        "party": "R",
-        "state": "TX"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 3,
-      "amendments": [],
-      "momentum": 36,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-4730",
-      "number": "S 4730",
-      "title": "Community College Agriculture Advancement Act of 2026",
-      "sector": "MOO",
-      "introduced_date": "2026-06-10",
-      "latest_action": {
-        "date": "2026-06-10",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4730",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Hickenlooper, John W. [D-CO]",
-        "party": "D",
-        "state": "CO"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 9,
-      "amendments": [],
-      "momentum": 39,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5785",
-      "number": "S 5785",
-      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
-      "sector": "SMH",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Warner, Mark R. [D-VA]",
-        "party": "D",
-        "state": "VA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 3,
-      "amendments": [],
-      "momentum": 36,
-      "sector_trade_flag": true
-    },
-    {
-      "id": "119-HR-4990",
-      "number": "HR 4990",
-      "title": "Wildfire Grid Resiliency Act",
-      "sector": "GRID",
-      "introduced_date": "2025-08-15",
-      "latest_action": {
-        "date": "2025-08-15",
-        "text": "Referred to the House Committee on Science, Space, and Technology."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/4990",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Torres, Norma J. [D-CA-35]",
-        "party": "D",
-        "state": "CA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-9372",
-      "number": "HR 9372",
-      "title": "Data Infrastructure Energy Measurement and Standards Act",
-      "sector": "PAVE",
-      "introduced_date": "2026-06-18",
-      "latest_action": {
-        "date": "2026-06-25",
-        "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 34 - 1."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9372",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Introduced",
-      "sponsor": {
-        "name": "Rep. Subramanyam, Suhas [D-VA-10]",
-        "party": "D",
-        "state": "VA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 11,
-      "amendments": [],
-      "momentum": 19,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-9464",
-      "number": "HR 9464",
-      "title": "To prohibit the Secretary of Agriculture from closing any research and development facility of the Forest Service.",
-      "sector": "MOO",
-      "introduced_date": "2026-06-25",
-      "latest_action": {
-        "date": "2026-06-25",
-        "text": "Referred to the House Committee on Agriculture."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9464",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Goodlander, Maggie [D-NH-2]",
-        "party": "D",
-        "state": "NH"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11067",
-      "number": "HR 11067",
-      "title": "To improve and promote commercial exports of defense articles and defense services by small businesses.",
-      "sector": "ITA",
-      "introduced_date": "2026-11-18",
-      "latest_action": {
-        "date": "2026-11-18",
-        "text": "Referred to the House Committee on Foreign Affairs."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11067",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Moore, Tim [R-NC-14]",
-        "party": "R",
-        "state": "NC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5815",
-      "number": "S 5815",
-      "title": "Election Infrastructure Security Act",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-20",
-      "latest_action": {
-        "date": "2026-11-20",
-        "text": "Read twice and referred to the Committee on Rules and Administration."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5815",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Warner, Mark R. [D-VA]",
-        "party": "D",
-        "state": "VA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 3,
-      "amendments": [],
-      "momentum": 36,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11100",
-      "number": "HR 11100",
-      "title": "Digital Infrastructure Security Act of 2026",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-19",
-      "latest_action": {
-        "date": "2026-11-19",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11100",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Harrigan, Pat [R-NC-10]",
-        "party": "R",
-        "state": "NC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
       "sector_trade_flag": false
     }
   ],
