@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:34:17Z",
+  "generated_at": "2026-12-23T17:14:21Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,10 +7,10 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 6,
+      "bill_count": 5,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 44
+      "avg_momentum": 45
     },
     "CIBR": {
       "name": "Cybersecurity",
@@ -27,10 +27,10 @@
       "short": "Grid",
       "etf": "GRID",
       "color": "#9B4638",
-      "bill_count": 3,
+      "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 265,
-      "avg_momentum": 35
+      "avg_momentum": 37
     },
     "QTUM": {
       "name": "Quantum Computing",
@@ -38,7 +38,7 @@
       "etf": "QTUM",
       "color": "#6B5CA5",
       "bill_count": 1,
-      "trade_count": 3,
+      "trade_count": 0,
       "lobbying_count": 223,
       "avg_momentum": 23
     },
@@ -47,7 +47,7 @@
       "short": "Biotech",
       "etf": "XBI",
       "color": "#2C6E8C",
-      "bill_count": 4,
+      "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 316,
       "avg_momentum": 42
@@ -67,20 +67,20 @@
       "short": "Space",
       "etf": "UFO",
       "color": "#4A5A6B",
-      "bill_count": 2,
+      "bill_count": 3,
       "trade_count": 0,
       "lobbying_count": 250,
-      "avg_momentum": 33
+      "avg_momentum": 36
     },
     "URA": {
       "name": "Uranium & Nuclear",
       "short": "Nuclear",
       "etf": "URA",
       "color": "#7A6A00",
-      "bill_count": 10,
+      "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 235,
-      "avg_momentum": 38
+      "avg_momentum": 35
     },
     "SMH": {
       "name": "Semiconductors & AI",
@@ -88,19 +88,19 @@
       "etf": "SMH",
       "color": "#B5533C",
       "bill_count": 10,
-      "trade_count": 3,
+      "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 40
+      "avg_momentum": 41
     },
     "ICLN": {
       "name": "Clean Energy",
       "short": "Clean Energy",
       "etf": "ICLN",
       "color": "#5A8F4C",
-      "bill_count": 2,
+      "bill_count": 3,
       "trade_count": 0,
       "lobbying_count": 165,
-      "avg_momentum": 31
+      "avg_momentum": 33
     },
     "MOO": {
       "name": "Agriculture",
@@ -121,16 +121,6 @@
       "trade_count": 0,
       "lobbying_count": 194,
       "avg_momentum": 26
-    },
-    "OTHER": {
-      "name": "Other / Unclassified",
-      "short": "Other",
-      "etf": null,
-      "color": "#565F73",
-      "bill_count": 0,
-      "trade_count": 10,
-      "lobbying_count": 0,
-      "avg_momentum": 0
     }
   },
   "bills": [
@@ -156,7 +146,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 23,
+      "momentum": 15,
       "sector_trade_flag": false
     },
     {
@@ -635,31 +625,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-S-6088",
-      "number": "S 6088",
-      "title": "Export Controls Modernization Act of 2026",
-      "sector": "SMH",
-      "introduced_date": "2026-12-20",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Introduced",
-      "sponsor": {
-        "name": "Sen. Cotton, Tom [R-AR]",
-        "party": "R",
-        "state": "AR"
-      },
-      "committee_count": 0,
-      "cosponsor_count": 7,
-      "amendments": [],
-      "momentum": 26,
-      "sector_trade_flag": true
-    },
-    {
       "id": "119-HR-11244",
       "number": "HR 11244",
       "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
@@ -960,31 +925,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-3978",
-      "number": "HR 3978",
-      "title": "Nuclear REFUEL (Recycling Efficient Fuels Utilizing Expedited Licensing) Act",
-      "sector": "URA",
-      "introduced_date": "2025-06-12",
-      "latest_action": {
-        "date": "2026-11-10",
-        "text": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 695."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/3978",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Latta, Robert E. [R-OH-5]",
-        "party": "R",
-        "state": "OH"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 28,
-      "amendments": [],
-      "momentum": 46,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-10998",
       "number": "HR 10998",
       "title": "Building Out Utility Infrastructure in Rural America Act",
@@ -1012,7 +952,7 @@
     {
       "id": "119-HR-11032",
       "number": "HR 11032",
-      "title": "To establish a grant program carried out by the Department of Homeland Security to fund university-based cybersecurity clinics at junior or community colleges, historically Black colleges and universities (HBCUs), Hispanic-serving institutions (HSIs), and other minority-serving institutions, and for other purposes.",
+      "title": "Cybersecurity Clinics Grant Program Act",
       "sector": "CIBR",
       "introduced_date": "2026-11-12",
       "latest_action": {
@@ -1132,7 +1072,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11449",
@@ -1157,31 +1097,6 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-5549",
-      "number": "HR 5549",
-      "title": "Efficient Nuclear Licensing Hearings Act",
-      "sector": "URA",
-      "introduced_date": "2025-09-23",
-      "latest_action": {
-        "date": "2026-11-12",
-        "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5549",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Griffith, H. Morgan [R-VA-9]",
-        "party": "R",
-        "state": "VA"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 25,
-      "amendments": [],
-      "momentum": 45,
       "sector_trade_flag": false
     },
     {
@@ -1285,31 +1200,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-11046",
-      "number": "HR 11046",
-      "title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-17",
-      "latest_action": {
-        "date": "2026-11-17",
-        "text": "Referred to the House Committee on Homeland Security."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11046",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Luttrell, Morgan [R-TX-8]",
-        "party": "R",
-        "state": "TX"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-11554",
       "number": "HR 11554",
       "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
@@ -1332,7 +1222,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-S-5733",
@@ -1382,7 +1272,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11582",
@@ -1432,7 +1322,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11594",
@@ -1460,31 +1350,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-9084",
-      "number": "HR 9084",
-      "title": "Department of Energy Nuclear Transparency Act",
-      "sector": "URA",
-      "introduced_date": "2026-06-02",
-      "latest_action": {
-        "date": "2026-11-12",
-        "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9084",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Castor, Kathy [D-FL-14]",
-        "party": "D",
-        "state": "FL"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-11607",
       "number": "HR 11607",
       "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
@@ -1507,31 +1372,6 @@
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
-    },
-    {
-      "id": "119-HR-9613",
-      "number": "HR 9613",
-      "title": "Nuclear Advisory Committee Reform Act",
-      "sector": "URA",
-      "introduced_date": "2026-07-09",
-      "latest_action": {
-        "date": "2026-11-10",
-        "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9613",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Harshbarger, Diana [R-TN-1]",
-        "party": "R",
-        "state": "TN"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1557,7 +1397,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11600",
@@ -1610,209 +1450,182 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-9612",
-      "number": "HR 9612",
-      "title": "American Enrichment Deployment Act",
+      "id": "119-S-3106",
+      "number": "S 3106",
+      "title": "No Nuclear Testing Without Approval Act",
       "sector": "URA",
-      "introduced_date": "2026-07-09",
+      "introduced_date": "2025-11-05",
       "latest_action": {
-        "date": "2026-11-10",
-        "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
+        "date": "2025-11-05",
+        "text": "Read twice and referred to the Committee on Armed Services."
       },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9612",
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3106",
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
       "sponsor": {
-        "name": "Rep. Fry, Russell [R-SC-7]",
-        "party": "R",
-        "state": "SC"
+        "name": "Sen. Cortez Masto, Catherine [D-NV]",
+        "party": "D",
+        "state": "NV"
       },
-      "committee_count": 2,
+      "committee_count": 1,
+      "cosponsor_count": 5,
+      "amendments": [],
+      "momentum": 37,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11598",
+      "number": "HR 11598",
+      "title": "Grid Resiliency Tax Credit Act",
+      "sector": "GRID",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Ways and Means."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11598",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Horsford, Steven [D-NV-4]",
+        "party": "D",
+        "state": "NV"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11592",
+      "number": "HR 11592",
+      "title": "To make permanent the program titled \"Assessing the Security and Quality of the U.S. Military Health System Pharmaceutical Supply Chain\", to direct the Secretary of Defense to prioritize purchasing medicines with a National Drug Code categorized as low-risk on the Department Essential Medicine list, and for other purposes.",
+      "sector": "XBI",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11592",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. DeLauro, Rosa L. [D-CT-3]",
+        "party": "D",
+        "state": "CT"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11597",
+      "number": "HR 11597",
+      "title": "To require the Consumer Product Safety Commission to carry out a public awareness campaign regarding the safe use of space heaters, and for other purposes.",
+      "sector": "UFO",
+      "introduced_date": "2026-12-21",
+      "latest_action": {
+        "date": "2026-12-21",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11597",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+        "party": "D",
+        "state": "NJ"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-8268",
+      "number": "HR 8268",
+      "title": "Biotechnology for All High School Students Act",
+      "sector": "XBI",
+      "introduced_date": "2026-04-14",
+      "latest_action": {
+        "date": "2026-04-14",
+        "text": "Referred to the House Committee on Science, Space, and Technology."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/8268",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. McBride, Sarah [D-DE-At Large]",
+        "party": "D",
+        "state": "DE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 13,
+      "amendments": [],
+      "momentum": 40,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11086",
+      "number": "HR 11086",
+      "title": "Plug-In Solar Savings Act of 2026",
+      "sector": "ICLN",
+      "introduced_date": "2026-11-19",
+      "latest_action": {
+        "date": "2026-11-19",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11086",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Barrag\u00e1n, Nanette Diaz [D-CA-44]",
+        "party": "D",
+        "state": "CA"
+      },
+      "committee_count": 1,
       "cosponsor_count": 6,
       "amendments": [],
       "momentum": 37,
       "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-2381",
+      "number": "S 2381",
+      "title": "PROACTIV Artificial Intelligence Data Act of 2025",
+      "sector": "SMH",
+      "introduced_date": "2025-07-22",
+      "latest_action": {
+        "date": "2025-07-22",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2381",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Cornyn, John [R-TX]",
+        "party": "R",
+        "state": "TX"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 3,
+      "amendments": [],
+      "momentum": 36,
+      "sector_trade_flag": false
     }
   ],
-  "trades": [
-    {
-      "sector": "OTHER",
-      "ticker": "WFC",
-      "company": "Wells Fargo & Company Common Stock",
-      "senator": "A. Mitchell McConnell, Jr.",
-      "transaction_date": "12/01/2026",
-      "filed_date": "12/15/2026",
-      "type": "Purchase",
-      "amount_range": "$15,001 - $50,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "FWONK",
-      "company": "Liberty Media Corporation - Series C Common Stock",
-      "senator": "John W Hickenlooper",
-      "transaction_date": "11/09/2026",
-      "filed_date": "11/29/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$100,001 - $250,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SIRI",
-      "company": "SiriusXM Holdings Inc. - Common Stock",
-      "senator": "John W Hickenlooper",
-      "transaction_date": "11/04/2026",
-      "filed_date": "11/29/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$50,001 - $100,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SIRI",
-      "company": "SiriusXM Holdings Inc. - Common Stock",
-      "senator": "John W Hickenlooper",
-      "transaction_date": "10/29/2026",
-      "filed_date": "11/29/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$100,001 - $250,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/05/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/05/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/07/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/07/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/09/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/09/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "11/04/2026",
-      "filed_date": "11/24/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "GS",
-      "company": "Goldman Sachs Group, Inc. (The) Common Stock",
-      "senator": "Rafael E Cruz",
-      "transaction_date": "11/11/2026",
-      "filed_date": "11/20/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$250,001 - $500,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CMBS",
-      "company": "iShares CMBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "TLH",
-      "company": "iShares 10-20 Year Treasury Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "HYBB",
-      "company": "iShares BB Rated Corporate Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "MBB",
-      "company": "iShares MBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/"
-    }
-  ],
+  "trades": [],
   "lobbying": [
     {
       "sector": "PAVE",
