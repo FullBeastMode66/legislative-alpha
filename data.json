@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:15:44Z",
+  "generated_at": "2026-12-26T16:12:26Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -17,7 +17,7 @@
       "short": "Cybersecurity",
       "etf": "CIBR",
       "color": "#3F7469",
-      "bill_count": 4,
+      "bill_count": 3,
       "trade_count": 0,
       "lobbying_count": 288,
       "avg_momentum": 38
@@ -107,7 +107,7 @@
       "short": "Agriculture",
       "etf": "MOO",
       "color": "#8A7A3C",
-      "bill_count": 6,
+      "bill_count": 7,
       "trade_count": 0,
       "lobbying_count": 209,
       "avg_momentum": 37
@@ -232,31 +232,6 @@
       "cosponsor_count": 10,
       "amendments": [],
       "momentum": 27,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-10873",
-      "number": "HR 10873",
-      "title": "AI Cyber Defense Act",
-      "sector": "CIBR",
-      "introduced_date": "2026-10-22",
-      "latest_action": {
-        "date": "2026-10-22",
-        "text": "Referred to the House Committee on Science, Space, and Technology."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10873",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Harrigan, Pat [R-NC-10]",
-        "party": "R",
-        "state": "NC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 3,
-      "amendments": [],
-      "momentum": 36,
       "sector_trade_flag": false
     },
     {
@@ -1632,6 +1607,31 @@
       "cosponsor_count": 3,
       "amendments": [],
       "momentum": 36,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-4730",
+      "number": "S 4730",
+      "title": "Community College Agriculture Advancement Act of 2026",
+      "sector": "MOO",
+      "introduced_date": "2026-06-10",
+      "latest_action": {
+        "date": "2026-06-10",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4730",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Hickenlooper, John W. [D-CO]",
+        "party": "D",
+        "state": "CO"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 9,
+      "amendments": [],
+      "momentum": 39,
       "sector_trade_flag": false
     }
   ],
