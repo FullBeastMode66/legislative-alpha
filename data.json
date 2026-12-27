@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:12:26Z",
+  "generated_at": "2026-12-27T16:57:41Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -60,7 +60,7 @@
       "bill_count": 11,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 37
+      "avg_momentum": 36
     },
     "UFO": {
       "name": "Space",
@@ -90,7 +90,7 @@
       "bill_count": 10,
       "trade_count": 4,
       "lobbying_count": 300,
-      "avg_momentum": 41
+      "avg_momentum": 40
     },
     "ICLN": {
       "name": "Clean Energy",
@@ -435,31 +435,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-10912",
-      "number": "HR 10912",
-      "title": "Fast Tracking European Investment in Ukraine\u2019s Defense Act",
-      "sector": "ITA",
-      "introduced_date": "2026-10-26",
-      "latest_action": {
-        "date": "2026-10-26",
-        "text": "Referred to the House Committee on Foreign Affairs."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10912",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Keating, William R. [D-MA-9]",
-        "party": "D",
-        "state": "MA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 6,
-      "amendments": [],
-      "momentum": 37,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-S-3597",
       "number": "S 3597",
       "title": "National Quantum Initiative Reauthorization Act of 2026",
@@ -557,31 +532,6 @@
       "cosponsor_count": 3,
       "amendments": [],
       "momentum": 36,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HRES-1642",
-      "number": "HRES 1642",
-      "title": "Expressing the sense of the House of Representatives that Congress must refuse to provide any additional funds or exceptional regulatory support to companies or financial institutions facing insolvency or financial collapse due to exposures to acute stress within the artificial intelligence market and must provide support to all harmed Americans instead.",
-      "sector": "SMH",
-      "introduced_date": "2026-10-29",
-      "latest_action": {
-        "date": "2026-10-29",
-        "text": "Referred to the Committee on Financial Services, and in addition to the Committees on the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/1642",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Casar, Greg [D-TX-35]",
-        "party": "D",
-        "state": "TX"
-      },
-      "committee_count": 3,
-      "cosponsor_count": 13,
-      "amendments": [],
-      "momentum": 40,
       "sector_trade_flag": false
     },
     {
@@ -1632,6 +1582,56 @@
       "cosponsor_count": 9,
       "amendments": [],
       "momentum": 39,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5785",
+      "number": "S 5785",
+      "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
+      "sector": "SMH",
+      "introduced_date": "2026-11-19",
+      "latest_action": {
+        "date": "2026-11-19",
+        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Warner, Mark R. [D-VA]",
+        "party": "D",
+        "state": "VA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 3,
+      "amendments": [],
+      "momentum": 36,
+      "sector_trade_flag": true
+    },
+    {
+      "id": "119-HR-11183",
+      "number": "HR 11183",
+      "title": "Defense Innovation Act of 2026",
+      "sector": "ITA",
+      "introduced_date": "2026-12-01",
+      "latest_action": {
+        "date": "2026-12-01",
+        "text": "Referred to the House Committee on Armed Services."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11183",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Whitesides, George [D-CA-27]",
+        "party": "D",
+        "state": "CA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 35,
       "sector_trade_flag": false
     }
   ],
