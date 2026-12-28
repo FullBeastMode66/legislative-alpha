@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:57:41Z",
+  "generated_at": "2026-12-28T20:46:58Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,10 +7,10 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 5,
+      "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 45
+      "avg_momentum": 41
     },
     "CIBR": {
       "name": "Cybersecurity",
@@ -27,7 +27,7 @@
       "short": "Grid",
       "etf": "GRID",
       "color": "#9B4638",
-      "bill_count": 4,
+      "bill_count": 5,
       "trade_count": 1,
       "lobbying_count": 265,
       "avg_momentum": 37
@@ -57,10 +57,10 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 11,
+      "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 36
+      "avg_momentum": 37
     },
     "UFO": {
       "name": "Space",
@@ -97,10 +97,10 @@
       "short": "Clean Energy",
       "etf": "ICLN",
       "color": "#5A8F4C",
-      "bill_count": 3,
+      "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 165,
-      "avg_momentum": 33
+      "avg_momentum": 28
     },
     "MOO": {
       "name": "Agriculture",
@@ -592,7 +592,7 @@
       "introduced_date": "2026-06-15",
       "latest_action": {
         "date": "2026-12-20",
-        "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote."
+        "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote. (CR S6814)"
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "amendments_count": 0,
@@ -655,31 +655,6 @@
       },
       "committee_count": 1,
       "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-10949",
-      "number": "HR 10949",
-      "title": "To direct the Secretary of Defense to expand the priority list for the Public Schools on Military Installations Program of the Department of Defense.",
-      "sector": "ITA",
-      "introduced_date": "2026-10-29",
-      "latest_action": {
-        "date": "2026-10-29",
-        "text": "Referred to the House Committee on Education and Workforce."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10949",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Vasquez, Gabe [D-NM-2]",
-        "party": "D",
-        "state": "NM"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
@@ -1132,31 +1107,6 @@
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11436",
-      "number": "HR 11436",
-      "title": "Reclaiming the Solar Supply Chain Act of 2026",
-      "sector": "ICLN",
-      "introduced_date": "2026-12-15",
-      "latest_action": {
-        "date": "2026-12-15",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11436",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Dingell, Debbie [D-MI-6]",
-        "party": "D",
-        "state": "MI"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 43,
       "sector_trade_flag": false
     },
     {
@@ -1632,6 +1582,56 @@
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 35,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-4990",
+      "number": "HR 4990",
+      "title": "Wildfire Grid Resiliency Act",
+      "sector": "GRID",
+      "introduced_date": "2025-08-15",
+      "latest_action": {
+        "date": "2025-08-15",
+        "text": "Referred to the House Committee on Science, Space, and Technology."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/4990",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Torres, Norma J. [D-CA-35]",
+        "party": "D",
+        "state": "CA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 35,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-9372",
+      "number": "HR 9372",
+      "title": "Data Infrastructure Energy Measurement and Standards Act",
+      "sector": "PAVE",
+      "introduced_date": "2026-06-18",
+      "latest_action": {
+        "date": "2026-06-25",
+        "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 34 - 1."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9372",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Introduced",
+      "sponsor": {
+        "name": "Rep. Subramanyam, Suhas [D-VA-10]",
+        "party": "D",
+        "state": "VA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 11,
+      "amendments": [],
+      "momentum": 19,
       "sector_trade_flag": false
     }
   ],
