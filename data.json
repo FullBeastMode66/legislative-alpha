@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:58:29Z",
+  "generated_at": "2026-12-30T21:14:48Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,7 +7,7 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 6,
+      "bill_count": 7,
       "trade_count": 0,
       "lobbying_count": 362,
       "avg_momentum": 41
@@ -17,18 +17,18 @@
       "short": "Cybersecurity",
       "etf": "CIBR",
       "color": "#3F7469",
-      "bill_count": 3,
+      "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 288,
-      "avg_momentum": 38
+      "avg_momentum": 37
     },
     "GRID": {
       "name": "Grid & Electrification",
       "short": "Grid",
       "etf": "GRID",
       "color": "#9B4638",
-      "bill_count": 5,
-      "trade_count": 1,
+      "bill_count": 4,
+      "trade_count": 0,
       "lobbying_count": 265,
       "avg_momentum": 37
     },
@@ -38,7 +38,7 @@
       "etf": "QTUM",
       "color": "#6B5CA5",
       "bill_count": 1,
-      "trade_count": 6,
+      "trade_count": 0,
       "lobbying_count": 223,
       "avg_momentum": 23
     },
@@ -60,17 +60,17 @@
       "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 37
+      "avg_momentum": 36
     },
     "UFO": {
       "name": "Space",
       "short": "Space",
       "etf": "UFO",
       "color": "#4A5A6B",
-      "bill_count": 3,
+      "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 250,
-      "avg_momentum": 36
+      "avg_momentum": 33
     },
     "URA": {
       "name": "Uranium & Nuclear",
@@ -80,27 +80,27 @@
       "bill_count": 6,
       "trade_count": 0,
       "lobbying_count": 235,
-      "avg_momentum": 35
+      "avg_momentum": 34
     },
     "SMH": {
       "name": "Semiconductors & AI",
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 10,
-      "trade_count": 4,
+      "bill_count": 9,
+      "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 40
+      "avg_momentum": 39
     },
     "ICLN": {
       "name": "Clean Energy",
       "short": "Clean Energy",
       "etf": "ICLN",
       "color": "#5A8F4C",
-      "bill_count": 2,
+      "bill_count": 3,
       "trade_count": 0,
       "lobbying_count": 165,
-      "avg_momentum": 28
+      "avg_momentum": 33
     },
     "MOO": {
       "name": "Agriculture",
@@ -110,7 +110,7 @@
       "bill_count": 7,
       "trade_count": 0,
       "lobbying_count": 209,
-      "avg_momentum": 37
+      "avg_momentum": 36
     },
     "FINX": {
       "name": "Financial Technology",
@@ -118,19 +118,9 @@
       "etf": "FINX",
       "color": "#3C6E8F",
       "bill_count": 2,
-      "trade_count": 1,
+      "trade_count": 0,
       "lobbying_count": 194,
       "avg_momentum": 26
-    },
-    "OTHER": {
-      "name": "Other / Unclassified",
-      "short": "Other",
-      "etf": null,
-      "color": "#565F73",
-      "bill_count": 0,
-      "trade_count": 38,
-      "lobbying_count": 0,
-      "avg_momentum": 0
     }
   },
   "bills": [
@@ -592,7 +582,7 @@
       "introduced_date": "2026-06-15",
       "latest_action": {
         "date": "2026-12-20",
-        "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote. (CR S6814)"
+        "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "amendments_count": 0,
@@ -760,31 +750,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-10987",
-      "number": "HR 10987",
-      "title": "Local Transmission Accountability Act",
-      "sector": "GRID",
-      "introduced_date": "2026-11-10",
-      "latest_action": {
-        "date": "2026-11-10",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10987",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
-        "party": "D",
-        "state": "VA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-5854",
       "number": "HR 5854",
       "title": "Sustainable Agriculture Research Act",
@@ -882,6 +847,31 @@
       "cosponsor_count": 3,
       "amendments": [],
       "momentum": 36,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-4699",
+      "number": "S 4699",
+      "title": "Guaranteeing Universal Access to Cybersecurity Act",
+      "sector": "CIBR",
+      "introduced_date": "2026-06-08",
+      "latest_action": {
+        "date": "2026-06-08",
+        "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4699",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Warner, Mark R. [D-VA]",
+        "party": "D",
+        "state": "VA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1006,8 +996,8 @@
       "committee_count": 3,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": true
+      "momentum": 35,
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11449",
@@ -1031,7 +1021,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -1132,7 +1122,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-S-5733",
@@ -1182,31 +1172,6 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
-    },
-    {
-      "id": "119-HR-11582",
-      "number": "HR 11582",
-      "title": "To amend the Food and Nutrition Act of 2008 to allow the Secretary of Agriculture, at the request of a State agency, to carry out a demonstration project in that State regarding staffing flexibility under the supplemental nutrition assistance program, and for other purposes.",
-      "sector": "MOO",
-      "introduced_date": "2026-12-21",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Referred to the House Committee on Agriculture."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11582",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Bacon, Don [R-NE-2]",
-        "party": "R",
-        "state": "NE"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 43,
       "sector_trade_flag": false
     },
     {
@@ -1232,7 +1197,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11594",
@@ -1260,29 +1225,29 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-11607",
-      "number": "HR 11607",
-      "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
-      "sector": "SMH",
+      "id": "119-HR-11588",
+      "number": "HR 11588",
+      "title": "Biomass Clean Energy Tax Credit Clarification Act of 2026",
+      "sector": "ICLN",
       "introduced_date": "2026-12-21",
       "latest_action": {
         "date": "2026-12-21",
-        "text": "Referred to the House Committee on Oversight and Government Reform."
+        "text": "Referred to the House Committee on Ways and Means."
       },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11588",
       "amendments_count": 0,
       "amendments_url": null,
       "status": "Committee",
       "sponsor": {
-        "name": "Rep. Panetta, Jimmy [D-CA-19]",
-        "party": "D",
-        "state": "CA"
+        "name": "Rep. Crane, Elijah [R-AZ-2]",
+        "party": "R",
+        "state": "AZ"
       },
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11580",
@@ -1307,7 +1272,7 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11600",
@@ -1337,8 +1302,8 @@
     {
       "id": "119-HR-11595",
       "number": "HR 11595",
-      "title": "To amend the National Defense Authorization Act for Fiscal Year 2023 to extend the assessments and reports of the Comptroller General of the United States relating to compliance with procurement requirements relating to rare earth elements and strategic and critical materials, and for other purposes.",
-      "sector": "ITA",
+      "title": "Extending Oversight of Critical Minerals Procurement Act",
+      "sector": "PAVE",
       "introduced_date": "2026-12-21",
       "latest_action": {
         "date": "2026-12-21",
@@ -1402,31 +1367,6 @@
         "name": "Rep. Horsford, Steven [D-NV-4]",
         "party": "D",
         "state": "NV"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": true
-    },
-    {
-      "id": "119-HR-11597",
-      "number": "HR 11597",
-      "title": "To require the Consumer Product Safety Commission to carry out a public awareness campaign regarding the safe use of space heaters, and for other purposes.",
-      "sector": "UFO",
-      "introduced_date": "2026-12-21",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11597",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Gottheimer, Josh [D-NJ-5]",
-        "party": "D",
-        "state": "NJ"
       },
       "committee_count": 1,
       "cosponsor_count": 0,
@@ -1557,7 +1497,7 @@
       "cosponsor_count": 3,
       "amendments": [],
       "momentum": 36,
-      "sector_trade_flag": true
+      "sector_trade_flag": false
     },
     {
       "id": "119-HR-11183",
@@ -1633,560 +1573,59 @@
       "amendments": [],
       "momentum": 19,
       "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-9464",
+      "number": "HR 9464",
+      "title": "To prohibit the Secretary of Agriculture from closing any research and development facility of the Forest Service.",
+      "sector": "MOO",
+      "introduced_date": "2026-06-25",
+      "latest_action": {
+        "date": "2026-06-25",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/9464",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Goodlander, Maggie [D-NH-2]",
+        "party": "D",
+        "state": "NH"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 35,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11067",
+      "number": "HR 11067",
+      "title": "To improve and promote commercial exports of defense articles and defense services by small businesses.",
+      "sector": "ITA",
+      "introduced_date": "2026-11-18",
+      "latest_action": {
+        "date": "2026-11-18",
+        "text": "Referred to the House Committee on Foreign Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11067",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Moore, Tim [R-NC-14]",
+        "party": "R",
+        "state": "NC"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 35,
+      "sector_trade_flag": false
     }
   ],
-  "trades": [
-    {
-      "sector": "OTHER",
-      "ticker": "WFC",
-      "company": "Wells Fargo & Company Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/27/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "GRID",
-      "ticker": "ETN",
-      "company": "Eaton Corporation",
-      "senator": "John Boozman",
-      "transaction_date": "11/27/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "DVN",
-      "company": "Devon Energy Corporation Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/27/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "MSI",
-      "company": "Motorola Solutions, Inc. Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/19/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "VEA",
-      "company": "Vanguard Developed Markets Index Fund - ETF Shares",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SPYM",
-      "company": "Tradr 2X Long SPY Monthly ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "IVV",
-      "company": "iShares Core S&P 500 ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "DALCX",
-      "company": "Dean Mid Cap Value Fund",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "MSFT",
-      "company": "Microsoft",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "MDY",
-      "company": "State Street SPDR S&P MIDCAP 400 ETF Trust",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "EFA",
-      "company": "iShares MSCI EAFE ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "IWM",
-      "company": "iShares Russell 2000 ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "AAPL",
-      "company": "Apple Inc. - Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "IVV",
-      "company": "iShares Core S&P 500 ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/06/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "COST",
-      "company": "Costco Wholesale Corporation - Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "ABBV",
-      "company": "AbbVie Inc. Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "FINX",
-      "ticker": "MA",
-      "company": "Mastercard",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "ECL",
-      "company": "Ecolab Inc. Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SPYM",
-      "company": "Tradr 2X Long SPY Monthly ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/27/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "John Boozman",
-      "transaction_date": "11/19/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "John Boozman",
-      "transaction_date": "11/19/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "TPYP",
-      "company": "Tortoise North American Pipeline Fund",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CMBS",
-      "company": "iShares CMBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "RNWGX",
-      "company": "NEW WORLD FUND INC - Class R-6",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "GIGB",
-      "company": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "JMBS",
-      "company": "Janus Henderson Mortgage-Backed Securities ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "GEM",
-      "company": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "HYBB",
-      "company": "iShares BB Rated Corporate Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "11/10/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CVS",
-      "company": "CVS Health Corporation Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/06/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SYY",
-      "company": "Sysco Holdings Corporation Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/06/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "COF",
-      "company": "Capital One Financial Corporation Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "GNRC",
-      "company": "Generac Holdlings Inc. Common Stock",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "BABA",
-      "company": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "senator": "John Boozman",
-      "transaction_date": "11/05/2026",
-      "filed_date": "12/22/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "WFC",
-      "company": "Wells Fargo & Company Common Stock",
-      "senator": "A. Mitchell McConnell, Jr.",
-      "transaction_date": "12/01/2026",
-      "filed_date": "12/15/2026",
-      "type": "Purchase",
-      "amount_range": "$15,001 - $50,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "FWONK",
-      "company": "Liberty Media Corporation - Series C Common Stock",
-      "senator": "John W Hickenlooper",
-      "transaction_date": "11/09/2026",
-      "filed_date": "11/29/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$100,001 - $250,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SIRI",
-      "company": "SiriusXM Holdings Inc. - Common Stock",
-      "senator": "John W Hickenlooper",
-      "transaction_date": "11/04/2026",
-      "filed_date": "11/29/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$50,001 - $100,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "SIRI",
-      "company": "SiriusXM Holdings Inc. - Common Stock",
-      "senator": "John W Hickenlooper",
-      "transaction_date": "10/29/2026",
-      "filed_date": "11/29/2026",
-      "type": "Sale (Full)",
-      "amount_range": "$100,001 - $250,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/05/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/05/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/07/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/07/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "QTUM",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/09/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "SMH",
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "senator": "Rand Paul",
-      "transaction_date": "11/09/2026",
-      "filed_date": "11/25/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "STLN",
-      "company": "Starling Oncology, Inc. - Common Stock",
-      "senator": "Richard Blumenthal",
-      "transaction_date": "11/04/2026",
-      "filed_date": "11/24/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "GS",
-      "company": "Goldman Sachs Group, Inc. (The) Common Stock",
-      "senator": "Rafael E Cruz",
-      "transaction_date": "11/11/2026",
-      "filed_date": "11/20/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$250,001 - $500,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CMBS",
-      "company": "iShares CMBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "TLH",
-      "company": "iShares 10-20 Year Treasury Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "HYBB",
-      "company": "iShares BB Rated Corporate Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "MBB",
-      "company": "iShares MBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/"
-    }
-  ],
+  "trades": [],
   "lobbying": [
     {
       "sector": "PAVE",
