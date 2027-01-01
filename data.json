@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:51:57Z",
+  "generated_at": "2027-01-01T18:06:12Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,7 +7,7 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 9,
+      "bill_count": 8,
       "trade_count": 0,
       "lobbying_count": 362,
       "avg_momentum": 48
@@ -57,7 +57,7 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 10,
+      "bill_count": 9,
       "trade_count": 0,
       "lobbying_count": 300,
       "avg_momentum": 35
@@ -107,10 +107,10 @@
       "short": "Agriculture",
       "etf": "MOO",
       "color": "#8A7A3C",
-      "bill_count": 7,
+      "bill_count": 9,
       "trade_count": 0,
       "lobbying_count": 209,
-      "avg_momentum": 36
+      "avg_momentum": 38
     },
     "FINX": {
       "name": "Financial Technology",
@@ -120,7 +120,7 @@
       "bill_count": 2,
       "trade_count": 1,
       "lobbying_count": 194,
-      "avg_momentum": 26
+      "avg_momentum": 30
     },
     "OTHER": {
       "name": "Other / Unclassified",
@@ -466,8 +466,8 @@
       "sector": "FINX",
       "introduced_date": "2026-09-14",
       "latest_action": {
-        "date": "2026-09-16",
-        "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 38 - 5."
+        "date": "2026-12-31",
+        "text": "Placed on the Union Calendar, Calendar No. 887."
       },
       "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/10357",
       "amendments_count": 0,
@@ -481,7 +481,7 @@
       "committee_count": 1,
       "cosponsor_count": 8,
       "amendments": [],
-      "momentum": 18,
+      "momentum": 26,
       "sector_trade_flag": false
     },
     {
@@ -785,6 +785,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-5079",
+      "number": "HR 5079",
+      "title": "Widespread Information Management for the Welfare of Infrastructure and Government Act",
+      "sector": "PAVE",
+      "introduced_date": "2025-09-02",
+      "latest_action": {
+        "date": "2026-12-31",
+        "text": "Placed on the Union Calendar, Calendar No. 869."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/5079",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Introduced",
+      "sponsor": {
+        "name": "Rep. Garbarino, Andrew R. [R-NY-2]",
+        "party": "R",
+        "state": "NY"
+      },
+      "committee_count": 6,
+      "cosponsor_count": 1,
+      "amendments": [],
+      "momentum": 23,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-HR-10998",
       "number": "HR 10998",
       "title": "Building Out Utility Infrastructure in Rural America Act",
@@ -1010,31 +1035,6 @@
       "sector_trade_flag": false
     },
     {
-      "id": "119-HR-11029",
-      "number": "HR 11029",
-      "title": "BRIDGE Care at Home Act",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-12",
-      "latest_action": {
-        "date": "2026-11-12",
-        "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11029",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Smith, Adrian [R-NE-3]",
-        "party": "R",
-        "state": "NE"
-      },
-      "committee_count": 2,
-      "cosponsor_count": 1,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
       "id": "119-HR-11022",
       "number": "HR 11022",
       "title": "AGRI\u2013FLOOD Resilience and Infrastructure Act",
@@ -1106,7 +1106,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": true
     },
     {
@@ -1154,31 +1154,6 @@
         "state": "MI"
       },
       "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 43,
-      "sector_trade_flag": true
-    },
-    {
-      "id": "119-HR-11604",
-      "number": "HR 11604",
-      "title": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes.",
-      "sector": "SMH",
-      "introduced_date": "2026-12-21",
-      "latest_action": {
-        "date": "2026-12-21",
-        "text": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, Energy and Commerce, Small Business, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11604",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Magaziner, Seth [D-RI-2]",
-        "party": "D",
-        "state": "RI"
-      },
-      "committee_count": 5,
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 43,
@@ -1460,6 +1435,56 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11626",
+      "number": "HR 11626",
+      "title": "To require the Secretary of Agriculture to enter into a memoranda of understanding with CFIUS with respect to reports under AFIDA and to update the AFIDA handbook.",
+      "sector": "MOO",
+      "introduced_date": "2026-12-31",
+      "latest_action": {
+        "date": "2026-12-31",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11626",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11639",
+      "number": "HR 11639",
+      "title": "To improve access to technology, artificial intelligence literacy, and workforce training for individuals affected by arrest, detention, or incarceration, ensure nondigital access to reentry assistance, and for other purposes.",
+      "sector": "SMH",
+      "introduced_date": "2026-12-31",
+      "latest_action": {
+        "date": "2026-12-31",
+        "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11639",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Davis, Danny K. [D-IL-7]",
+        "party": "D",
+        "state": "IL"
+      },
+      "committee_count": 2,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": true
+    },
+    {
       "id": "119-S-5785",
       "number": "S 5785",
       "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
@@ -1560,6 +1585,31 @@
       "sector_trade_flag": false
     },
     {
+      "id": "119-HR-11625",
+      "number": "HR 11625",
+      "title": "To direct the Secretary of Agriculture to establish at least 1 research innovation hub for the purpose of carrying out research, extension, or education activities for certain areas of focus, and for other purposes,.",
+      "sector": "MOO",
+      "introduced_date": "2026-12-31",
+      "latest_action": {
+        "date": "2026-12-31",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11625",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Bacon, Don [R-NE-2]",
+        "party": "R",
+        "state": "NE"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 43,
+      "sector_trade_flag": false
+    },
+    {
       "id": "119-HR-9464",
       "number": "HR 9464",
       "title": "To prohibit the Secretary of Agriculture from closing any research and development facility of the Forest Service.",
@@ -1582,56 +1632,6 @@
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-HR-11067",
-      "number": "HR 11067",
-      "title": "To improve and promote commercial exports of defense articles and defense services by small businesses.",
-      "sector": "ITA",
-      "introduced_date": "2026-11-18",
-      "latest_action": {
-        "date": "2026-11-18",
-        "text": "Referred to the House Committee on Foreign Affairs."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11067",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Rep. Moore, Tim [R-NC-14]",
-        "party": "R",
-        "state": "NC"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 0,
-      "amendments": [],
-      "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-5815",
-      "number": "S 5815",
-      "title": "Election Infrastructure Security Act",
-      "sector": "PAVE",
-      "introduced_date": "2026-11-20",
-      "latest_action": {
-        "date": "2026-11-20",
-        "text": "Read twice and referred to the Committee on Rules and Administration."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5815",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Warner, Mark R. [D-VA]",
-        "party": "D",
-        "state": "VA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 3,
-      "amendments": [],
-      "momentum": 36,
       "sector_trade_flag": false
     }
   ],
@@ -38191,6 +38191,20 @@
       "sector": "URA",
       "ticker": "CEG",
       "company": "Constellation Energy",
+      "client_name": "BROWNSTEIN (BHFS, LLP) OBO CONSTELLATION ENERGY GENERATION, LLC FKA EXELON",
+      "registrant_name": "RUTLEDGE POLICY GROUP, LLC",
+      "filing_type": "4th Quarter - Termination (No Activity)",
+      "filing_period": "4th Quarter (Oct 1 - Dec 31)",
+      "filing_year": 2026,
+      "income": null,
+      "posted_date": "2026-12-31T23:07:45-05:00",
+      "issues": [],
+      "filing_url": "https://lda.gov/filings/public/filing/5bd55691-c55b-43e9-9bc8-fe5d8e71dabe/print/"
+    },
+    {
+      "sector": "URA",
+      "ticker": "CEG",
+      "company": "Constellation Energy",
       "client_name": "CONSTELLATION ENERGY GENERATION, LLC",
       "registrant_name": "OGR",
       "filing_type": "4th Quarter - Termination",
@@ -38599,22 +38613,6 @@
         "Taxation/Internal Revenue Code"
       ],
       "filing_url": "https://lda.gov/filings/public/filing/abf28b7e-2f24-4b0e-adfe-7366f8db9f21/print/"
-    },
-    {
-      "sector": "URA",
-      "ticker": "CEG",
-      "company": "Constellation Energy",
-      "client_name": "CONSTELLATION ENERGY GENERATION, LLC",
-      "registrant_name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-      "filing_type": "1st Quarter - Report",
-      "filing_period": "1st Quarter (Jan 1 - Mar 31)",
-      "filing_year": 2026,
-      "income": "70000.00",
-      "posted_date": "2026-04-20T12:09:00-04:00",
-      "issues": [
-        "Taxation/Internal Revenue Code"
-      ],
-      "filing_url": "https://lda.gov/filings/public/filing/10ed14ba-71af-460b-ad09-415ccdf34323/print/"
     },
     {
       "sector": "URA",
