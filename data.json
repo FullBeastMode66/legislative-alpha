@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:06:12Z",
+  "generated_at": "2027-01-02T16:56:18Z",
   "congress": 119,
   "sectors": {
     "PAVE": {
@@ -7,10 +7,10 @@
       "short": "Infrastructure",
       "etf": "PAVE",
       "color": "#C98A3B",
-      "bill_count": 8,
+      "bill_count": 9,
       "trade_count": 0,
       "lobbying_count": 362,
-      "avg_momentum": 48
+      "avg_momentum": 47
     },
     "CIBR": {
       "name": "Cybersecurity",
@@ -20,7 +20,7 @@
       "bill_count": 4,
       "trade_count": 0,
       "lobbying_count": 288,
-      "avg_momentum": 37
+      "avg_momentum": 35
     },
     "GRID": {
       "name": "Grid & Electrification",
@@ -57,10 +57,10 @@
       "short": "Defense",
       "etf": "ITA",
       "color": "#5B4636",
-      "bill_count": 9,
+      "bill_count": 10,
       "trade_count": 0,
       "lobbying_count": 300,
-      "avg_momentum": 35
+      "avg_momentum": 33
     },
     "UFO": {
       "name": "Space",
@@ -70,7 +70,7 @@
       "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 250,
-      "avg_momentum": 33
+      "avg_momentum": 29
     },
     "URA": {
       "name": "Uranium & Nuclear",
@@ -87,7 +87,7 @@
       "short": "Semis & AI",
       "etf": "SMH",
       "color": "#B5533C",
-      "bill_count": 8,
+      "bill_count": 7,
       "trade_count": 4,
       "lobbying_count": 300,
       "avg_momentum": 38
@@ -97,10 +97,10 @@
       "short": "Clean Energy",
       "etf": "ICLN",
       "color": "#5A8F4C",
-      "bill_count": 3,
+      "bill_count": 2,
       "trade_count": 0,
       "lobbying_count": 165,
-      "avg_momentum": 33
+      "avg_momentum": 40
     },
     "MOO": {
       "name": "Agriculture",
@@ -128,7 +128,7 @@
       "etf": null,
       "color": "#565F73",
       "bill_count": 0,
-      "trade_count": 38,
+      "trade_count": 34,
       "lobbying_count": 0,
       "avg_momentum": 0
     }
@@ -157,31 +157,6 @@
       "cosponsor_count": 1,
       "amendments": [],
       "momentum": 15,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-SRES-950",
-      "number": "SRES 950",
-      "title": "A resolution designating the week of September 14 through September 18, 2026, as \"National Clean Energy Week\".",
-      "sector": "ICLN",
-      "introduced_date": "2026-10-15",
-      "latest_action": {
-        "date": "2026-11-10",
-        "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5525)"
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/950",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Introduced",
-      "sponsor": {
-        "name": "Sen. Collins, Susan M. [R-ME]",
-        "party": "R",
-        "state": "ME"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 9,
-      "amendments": [],
-      "momentum": 19,
       "sector_trade_flag": false
     },
     {
@@ -256,7 +231,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -281,7 +256,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -306,7 +281,7 @@
       "committee_count": 1,
       "cosponsor_count": 1,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -331,7 +306,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -356,7 +331,7 @@
       "committee_count": 1,
       "cosponsor_count": 0,
       "amendments": [],
-      "momentum": 43,
+      "momentum": 35,
       "sector_trade_flag": false
     },
     {
@@ -932,31 +907,6 @@
       "cosponsor_count": 0,
       "amendments": [],
       "momentum": 35,
-      "sector_trade_flag": false
-    },
-    {
-      "id": "119-S-4727",
-      "number": "S 4727",
-      "title": "Artificial Intelligence Environmental Impacts Act of 2026",
-      "sector": "SMH",
-      "introduced_date": "2026-06-09",
-      "latest_action": {
-        "date": "2026-06-09",
-        "text": "Read twice and referred to the Committee on Environment and Public Works."
-      },
-      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4727",
-      "amendments_count": 0,
-      "amendments_url": null,
-      "status": "Committee",
-      "sponsor": {
-        "name": "Sen. Markey, Edward J. [D-MA]",
-        "party": "D",
-        "state": "MA"
-      },
-      "committee_count": 1,
-      "cosponsor_count": 4,
-      "amendments": [],
-      "momentum": 37,
       "sector_trade_flag": false
     },
     {
@@ -1633,6 +1583,56 @@
       "amendments": [],
       "momentum": 35,
       "sector_trade_flag": false
+    },
+    {
+      "id": "119-HR-11067",
+      "number": "HR 11067",
+      "title": "To improve and promote commercial exports of defense articles and defense services by small businesses.",
+      "sector": "ITA",
+      "introduced_date": "2026-11-18",
+      "latest_action": {
+        "date": "2026-11-18",
+        "text": "Referred to the House Committee on Foreign Affairs."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/house-bill/11067",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Rep. Moore, Tim [R-NC-14]",
+        "party": "R",
+        "state": "NC"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 0,
+      "amendments": [],
+      "momentum": 35,
+      "sector_trade_flag": false
+    },
+    {
+      "id": "119-S-5815",
+      "number": "S 5815",
+      "title": "Election Infrastructure Security Act",
+      "sector": "PAVE",
+      "introduced_date": "2026-11-20",
+      "latest_action": {
+        "date": "2026-11-20",
+        "text": "Read twice and referred to the Committee on Rules and Administration."
+      },
+      "congress_gov_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5815",
+      "amendments_count": 0,
+      "amendments_url": null,
+      "status": "Committee",
+      "sponsor": {
+        "name": "Sen. Warner, Mark R. [D-VA]",
+        "party": "D",
+        "state": "VA"
+      },
+      "committee_count": 1,
+      "cosponsor_count": 3,
+      "amendments": [],
+      "momentum": 36,
+      "sector_trade_flag": false
     }
   ],
   "trades": [
@@ -2141,50 +2141,6 @@
       "type": "Sale (Partial)",
       "amount_range": "$250,001 - $500,000",
       "report_url": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "CMBS",
-      "company": "iShares CMBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "TLH",
-      "company": "iShares 10-20 Year Treasury Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Sale (Partial)",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "HYBB",
-      "company": "iShares BB Rated Corporate Bond ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/"
-    },
-    {
-      "sector": "OTHER",
-      "ticker": "MBB",
-      "company": "iShares MBS ETF",
-      "senator": "John Boozman",
-      "transaction_date": "10/21/2026",
-      "filed_date": "11/17/2026",
-      "type": "Purchase",
-      "amount_range": "$1,001 - $15,000",
-      "report_url": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/"
     }
   ],
   "lobbying": [
